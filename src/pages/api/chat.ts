@@ -5,7 +5,7 @@ export const prerender = false;
 
 const DEEPSEEK_API_KEY = import.meta.env.DEEPSEEK_API_KEY;
 const DEEPSEEK_API_URL = 'https://api.deepseek.com/v1/chat/completions';
-const MODEL = 'deepseek-v4-pro';
+const MODEL = 'deepseek-flash';
 
 const SYSTEM_PROMPT = `你是 Kailash 2026 的 AI 朝圣助手（小冈）。你的知识聚焦于冈仁波齐（Mount Kailash）转山。
 
