@@ -1,0 +1,264 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import BookingModal from '../../components/BookingModal.astro';
+
+const packages = [
+  {
+    name: 'Essential Pilgrimage',
+    nameEn: 'Essential Pilgrimage',
+    price: '$1,299',
+    duration: '8 Days 7 Nights',
+    groupSize: '6-12 people',
+    icon: '🥾',
+    popular: false,
+    features: [
+      '✓ Lhasa pickup + Ngari round-trip transport',
+      '✓ 3-day kora with full guide',
+      '✓ Guesthouse stays (dormitory)',
+      '✓ Altitude sickness emergency care',
+      '✓ Kailash entry permit',
+      '✓ Basic travel insurance',
+      '✗ Lhasa accommodation (can book)',
+      '✗ Single room upgrade',
+    ],
+    cta: 'Inquire Now',
+  },
+  {
+    name: 'Premium Pilgrimage',
+    nameEn: 'Premium Pilgrimage',
+    price: '$2,499',
+    duration: '12 Days 11 Nights',
+    groupSize: '4-8 people',
+    icon: '⭐',
+    popular: true,
+    features: [
+      '✓ 2 nights boutique hotel in Lhasa (acclimatization)',
+      '✓ Lhasa pilgrimage tour (Jokhang/Potala)',
+      '✓ Ngari 4x4 round-trip (3 per vehicle)',
+      '✓ 3-day kora with guide + porter service',
+      '✓ Best available stays (twin room priority)',
+      '✓ 1-day Lake Manasarovar circuit',
+      '✓ Full medical support throughout',
+      '✓ Pilgrimage certificate + prayer flag',
+    ],
+    cta: 'Book Now',
+  },
+  {
+    name: 'Bespoke Pilgrimage',
+    nameEn: 'Bespoke Pilgrimage',
+    price: 'From $3,999',
+    duration: 'Custom Duration',
+    groupSize: '1-6 people',
+    icon: '👑',
+    popular: false,
+    features: [
+      '✓ Fully customized private itinerary',
+      '✓ 5-star Lhasa + best Ngari stays',
+      '✓ Private 4x4 + driver throughout',
+      '✓ 1-on-1 senior pilgrimage guide',
+      '✓ Private porter + horse riding option',
+      '✓ Professional photographer (optional)',
+      '✓ Tibetan medicine + blood oxygen monitoring',
+      '✓ Flexible cancellation/rescheduling',
+    ],
+    cta: 'Customize',
+  },
+];
+
+const whyUs = [
+  { icon: '🕉️', title: 'Kailash Experts', desc: 'Our team has completed 50+ koras. We know every route and supply point. We lead ourselves, not subcontract.' },
+  { icon: '⚖️', title: 'Interfaith Respect', desc: 'Whether Buddhist, Hindu, Bön, or Jain, your religious practices will be respected and facilitated.' },
+  { icon: '🛡️', title: 'Safety First', desc: 'Full altitude emergency equipment. All guides hold Red Cross first aid certification. Backup oxygen at the highest pass.' },
+  { icon: '💰', title: 'Transparent Pricing', desc: 'Price includes all permits, transport, accommodation, and guide fees. No hidden costs, no forced shopping.' },
+];
+
+const itinerary = [
+  { day: 'Day 1-2', title: 'Arrive Lhasa · Acclimatize', desc: 'Airport pickup, hotel check-in, Jokhang Temple pilgrimage, Potala Palace visit. Health assessment.' },
+  { day: 'Day 3-4', title: 'Lhasa → Ngari', desc: '4x4 westward on G219, via Yamdrok Lake, Gyantse Fort, Everest viewpoint. Pilgrimage stops along the way.' },
+  { day: 'Day 5', title: 'Arrive Darchen · Prepare', desc: 'Check in Darchen guesthouse, pre-kora briefing, gear check, meet your guide. Sunset view of Kailash.' },
+  { day: 'Day 6-8', title: '52km Kora Trek', desc: '3 days 2 nights: Darchen → Drirapuk → Drolma La (5,630m) → Zongchu → Darchen. Complete the sacred kora.' },
+  { day: 'Day 9', title: 'Lake Manasarovar', desc: 'Circuit the sacred lake, ritual bathing. Via Rakshas Tal ghost lake, Guge Kingdom ruins (premium).' },
+  { day: 'Day 10-12', title: 'Return to Lhasa', desc: 'Return to Lhasa via Qinghai route. Celebration dinner, pilgrimage certificate. Airport drop-off.' },
+];
+
+const faq = [
+  { q: 'I have no high-altitude trekking experience. Can I join?', a: 'Yes. The Essential package suits healthy individuals. We have a professional acclimatization plan — 3 days in Lhasa first, with guides monitoring throughout. Emergency descent is arranged if severe altitude sickness occurs.' },
+  { q: 'When is the best time to go?', a: 'May–October is kora season. 2026 is the Tibetan Horse Year — Kailash\'s birth year. One kora equals 13 circuits of merit. The most significant year to pilgrimage, also the most popular. Book early.' },
+  { q: 'What\'s included and excluded?', a: 'Included: transport in itinerary, accommodation, guide, permits, insurance. Excluded: flights to Lhasa, personal gear, personal expenses, tips. Detailed list sent upon confirmation.' },
+  { q: 'Can I join alone?', a: 'Absolutely. 70% of our pilgrims join solo. You\'ll form a small group with like-minded pilgrims — many form lifelong friendships.' },
+];
+---
+
+<Layout lang="en" title="2026 Kailash Kora Pilgrimage Tours — Book Now | Kailash 2026" description="2026 Tibetan Horse Year — Kailash's birth year. Three pilgrimage packages (8/12/custom days), expert guides, from $1,299. Join pilgrims worldwide on the sacred kora.">
+
+  <!-- Hero -->
+  <section class="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-[url('/images/kailash-hero-mobile.webp')] bg-cover bg-center md:bg-[url('/images/kailash-hero.webp')]"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-kailash-dark/70 via-kailash-dark/50 to-kailash-dark"></div>
+
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+      <p class="text-kailash-gold text-sm md:text-base tracking-[0.3em] uppercase mb-4 font-light">🐎 2026 Horse Year · Once Every 12 Years</p>
+      <h1 class="font-display text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">Kailash Kora<span class="block text-kailash-gold mt-2">Pilgrimage Tours</span></h1>
+      <p class="text-xl md:text-2xl text-white/80 mb-4 max-w-2xl mx-auto font-light">Expert Guides · Safety Assured · Interfaith Respect · 8–12 Day Immersion</p>
+      <p class="text-lg text-white/60 mb-10">May–Oct 2026 · Monthly Departures · Limited Spots</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#packages" class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">View Packages & Book</a>
+        <a href="#itinerary" class="border-2 border-white/40 text-white px-10 py-5 rounded-xl font-semibold text-lg hover:bg-white/10 transition">View Itinerary</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horse Year Banner -->
+  <section class="bg-kailash-gold py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🐎</span>
+          <div>
+            <p class="text-kailash-dark font-bold text-lg">2026 Tibetan Horse Year — Kailash's Birth Year</p>
+            <p class="text-kailash-dark/70 text-sm">One kora in Horse Year = 13 circuits of merit. Once every 12 years — how many in a lifetime?</p>
+          </div>
+        </div>
+        <a href="#packages" class="bg-kailash-dark text-kailash-gold px-8 py-3 rounded-xl font-bold hover:bg-kailash-stone transition whitespace-nowrap">🔥 Reserve Your Spot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour Packages -->
+  <section id="packages" class="py-20 bg-kailash-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-display text-4xl font-bold text-kailash-dark mb-4">Choose Your Pilgrimage</h2>
+        <p class="text-lg text-gray-500">Three levels, different depths, one sacred path</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        {packages.map((pkg) => (
+          <div class={`relative bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 ${pkg.popular ? 'ring-2 ring-kailash-gold scale-[1.02] md:scale-105' : ''}`}>
+            {pkg.popular && (
+              <div class="absolute top-0 right-0 bg-kailash-gold text-kailash-dark px-6 py-1.5 rounded-bl-xl font-bold text-sm">🔥 Most Popular</div>
+            )}
+            <div class="p-8">
+              <div class="text-5xl mb-4">{pkg.icon}</div>
+              <h3 class="font-display text-2xl font-bold text-kailash-dark mb-2">{pkg.name}</h3>
+              <p class="text-gray-500 text-sm mb-6">{pkg.duration} · {pkg.groupSize}</p>
+
+              <div class="mb-6">
+                <span class="font-display text-4xl font-bold text-kailash-dark">{pkg.price}</span>
+                <span class="text-gray-400 text-sm ml-1">/ person</span>
+              </div>
+
+              <ul class="space-y-3 mb-8">
+                {pkg.features.map((f) => (
+                  <li class={`text-sm ${f.startsWith('✗') ? 'text-gray-400 line-through' : 'text-gray-700'}`}>{f}</li>
+                ))}
+              </ul>
+
+              <button onclick={`openBookingModal('${pkg.name}')`}
+                 class={`w-full text-center py-4 rounded-xl font-bold transition ${
+                   pkg.popular
+                     ? 'bg-kailash-gold text-kailash-dark hover:bg-kailash-accent shadow-lg shadow-kailash-gold/25'
+                     : 'bg-kailash-dark text-white hover:bg-kailash-stone'
+                 }`}>
+                {pkg.cta}
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <p class="text-center text-gray-500 text-sm mt-8">💰 All prices include permits, transport, accommodation, guide. Excludes flights to Lhasa.</p>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-display text-4xl font-bold text-kailash-dark mb-4">Why Pilgrimage With Us</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        {whyUs.map((item) => (
+          <div class="text-center">
+            <div class="text-5xl mb-4">{item.icon}</div>
+            <h3 class="font-display text-xl font-bold text-kailash-dark mb-3">{item.title}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Itinerary -->
+  <section id="itinerary" class="py-20 bg-kailash-light">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-display text-4xl font-bold text-kailash-dark mb-4">Sample Itinerary (Premium)</h2>
+        <p class="text-lg text-gray-500">12 days from Lhasa to Kailash — a complete pilgrimage journey</p>
+      </div>
+
+      <div class="space-y-4">
+        {itinerary.map((item, i) => (
+          <div class="bg-white rounded-xl p-6 flex gap-6 items-start shadow-sm hover:shadow-md transition">
+            <div class="flex-shrink-0 w-12 h-12 bg-kailash-gold text-kailash-dark rounded-full flex items-center justify-center font-bold text-lg">{i + 1}</div>
+            <div>
+              <p class="text-kailash-gold text-sm font-semibold mb-1">{item.day}</p>
+              <h3 class="font-display text-xl font-bold text-kailash-dark mb-2">{item.title}</h3>
+              <p class="text-gray-600">{item.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-kailash-dark text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">🐎 2026 Horse Year — Begin Your Pilgrimage</h2>
+      <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto leading-relaxed">Limited spots — only 1–2 groups per month. Email or message us on WeChat to reserve your pilgrimage.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <button onclick="openBookingModal()"
+           class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">
+          📧 Book or Inquire Now
+        </button>
+        <div class="bg-white/10 rounded-xl px-8 py-5">
+          <p class="text-white/50 text-sm mb-1">Or on WeChat / Email</p>
+          <p class="text-kailash-gold text-xl font-bold">Kailash2026 · kailash2026Lucas@outlook.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legal Disclaimer -->
+  <section class="py-12 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-gray-500 text-xs leading-relaxed">
+        <strong>Service Note:</strong> Kailash 2026 is an information service platform. The pilgrimage tours shown are operated and delivered by licensed local Tibetan travel agencies. We provide itinerary consulting, information integration, and quality assurance. Please read the <a href="/terms" class="text-kailash-gold underline">Terms of Service</a> before booking. All routes and prices may be adjusted due to weather, policy, or other factors, subject to final confirmation.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-3xl font-bold text-kailash-dark mb-12 text-center">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        {faq.map((item) => (
+          <details class="bg-kailash-light rounded-xl p-6 group cursor-pointer">
+            <summary class="font-semibold text-kailash-dark text-lg list-none flex justify-between items-center">
+              {item.q}
+              <svg class="w-5 h-5 text-kailash-gold group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Modal -->
+  <BookingModal lang="en" packages={packages.map(p => ({ name: p.name, nameEn: p.nameEn, icon: p.icon }))} />
+</Layout>

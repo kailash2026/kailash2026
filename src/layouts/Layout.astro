@@ -2,6 +2,7 @@
 import Analytics from '../components/Analytics.astro';
 import SEO from '../components/SEO.astro';
 import NewsletterPopup from '../components/NewsletterPopup.astro';
+import VercelAnalytics from '@vercel/analytics/astro';
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
 
@@ -80,13 +81,34 @@ const navItems = [
   { label: 'ང་ཚོ།', labelZh: '关于我们', labelEn: 'About', labelHi: 'हमारे बारे में', labelJa: '私たちについて', href: '/about' },
   { label: 'འབྲེལ་བ།', labelZh: '联系我们', labelEn: 'Contact', labelHi: 'संपर्क करें', labelJa: 'お問い合わせ', href: '/contact' },
 ];
+
+// Which zh routes have a translated page per language (drives language-aware nav links)
+const localizedRoutes: Record<string, string[]> = {
+  en: ['/about', '/ali', '/contact', '/culture', '/faq', '/gallery', '/guide', '/horse-year-2026', '/packages', '/routes', '/stories', '/blog', '/codex'],
+  hi: ['/about', '/ali', '/assistant', '/contact', '/culture', '/faq', '/gallery', '/guide', '/horse-year-2026', '/packages', '/routes', '/stories', '/messages', '/blog', '/codex'],
+  ja: ['/about', '/ali', '/assistant', '/contact', '/culture', '/faq', '/gallery', '/guide', '/horse-year-2026', '/routes', '/stories', '/messages', '/blog', '/codex'],
+};
+
+// Home URL for the current language
+const homeHref = pageLang === 'zh' ? '/' : `/${pageLang}/`;
+
+// Prefix a zh route with the current language when a translated page exists;
+// otherwise keep the zh URL so the link never 404s.
+const localizeHref = (href: string) => {
+  if (!href || href.startsWith('#') || href.startsWith('http')) return href;
+  if (href === '/') return homeHref;
+  if (pageLang === 'zh') return href;
+  const route = href.replace(/\/+$/, '') || '/';
+  const hasTranslation = (localizedRoutes[pageLang] || []).some((r) => route === r || route.startsWith(r + '/'));
+  return hasTranslation ? `/${pageLang}${route}` : href;
+};
 ---
 
 <!DOCTYPE html>
 <html lang={htmlLang}>
 <head>
   <SEO title={title} description={description} />
-  <Analytics />
+  <Analytics lang={pageLang} />
   <meta name="msvalidate.01" content="A201D66C22CCDC609070662B96215D47" />
   <link rel="alternate" hreflang="zh-CN" href={zhAlt} />
   <link rel="alternate" hreflang="en" href={enAlt} />
@@ -101,12 +123,12 @@ const navItems = [
   <header class="fixed top-0 w-full bg-kailash-dark/95 backdrop-blur-sm z-50">
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
-        <a href="/" class="text-kailash-gold font-display text-2xl font-bold">Kailash 2026</a>
+        <a href={homeHref} class="text-kailash-gold font-display text-2xl font-bold">Kailash 2026</a>
 
         {/* Desktop Nav */}
         <div class="hidden lg:flex items-center gap-1 xl:gap-2">
           {navItems.slice(0, 6).map(item => (
-            <a href={item.href} class="text-white hover:text-kailash-gold transition text-sm group relative whitespace-nowrap px-1.5 xl:px-2 py-1">
+            <a href={localizeHref(item.href)} class="text-white hover:text-kailash-gold transition text-sm group relative whitespace-nowrap px-1.5 xl:px-2 py-1">
               <span>{item[navLabelKey]}</span>
               <span class="hidden group-hover:inline text-xs text-kailash-gold ml-1">{item.label}</span>
             </a>
@@ -122,7 +144,7 @@ const navItems = [
             </button>
             <div class="absolute right-0 top-full mt-2 w-44 bg-kailash-dark/95 backdrop-blur-sm rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 border border-white/10">
               {navItems.slice(6).map(item => (
-                <a href={item.href} class="block px-4 py-2.5 text-sm text-white hover:text-kailash-gold hover:bg-white/5 first:rounded-t-xl last:rounded-b-xl transition whitespace-nowrap">
+                <a href={localizeHref(item.href)} class="block px-4 py-2.5 text-sm text-white hover:text-kailash-gold hover:bg-white/5 first:rounded-t-xl last:rounded-b-xl transition whitespace-nowrap">
                   {item[navLabelKey]}
                 </a>
               ))}
@@ -185,7 +207,7 @@ const navItems = [
       <div id="mobile-menu" class="hidden lg:hidden pb-4">
         <div class="flex flex-col space-y-1">
           {navItems.map(item => (
-            <a href={item.href} class="text-white hover:text-kailash-gold transition py-2.5 px-2 rounded-lg hover:bg-white/5">
+            <a href={localizeHref(item.href)} class="text-white hover:text-kailash-gold transition py-2.5 px-2 rounded-lg hover:bg-white/5">
               {item[navLabelKey]}
             </a>
           ))}
@@ -219,7 +241,7 @@ const navItems = [
               </svg>
             </button>
           </div>
-          <a href="/guide" class="bg-kailash-gold text-kailash-dark px-4 py-3 rounded-lg font-medium text-center mt-2">
+          <a href={localizeHref('/guide')} class="bg-kailash-gold text-kailash-dark px-4 py-3 rounded-lg font-medium text-center mt-2">
             Explore / 探索
           </a>
         </div>
@@ -242,24 +264,24 @@ const navItems = [
         <div>
           <h4 class="font-medium mb-4">探索</h4>
           <ul class="space-y-2 text-gray-400 text-sm">
-            <li><a href="/culture" class="hover:text-kailash-gold">神山文化</a></li>
-            <li><a href="/guide" class="hover:text-kailash-gold">朝圣攻略</a></li>
-            <li><a href="/routes" class="hover:text-kailash-gold">转山路线</a></li>
-            <li><a href="/codex" class="hover:text-kailash-gold">知识宝典</a></li>
-            <li><a href="/stories" class="hover:text-kailash-gold">朝圣故事</a></li>
-            <li><a href="/gallery" class="hover:text-kailash-gold">图库</a></li>
+            <li><a href={localizeHref('/culture')} class="hover:text-kailash-gold">神山文化</a></li>
+            <li><a href={localizeHref('/guide')} class="hover:text-kailash-gold">朝圣攻略</a></li>
+            <li><a href={localizeHref('/routes')} class="hover:text-kailash-gold">转山路线</a></li>
+            <li><a href={localizeHref('/codex')} class="hover:text-kailash-gold">知识宝典</a></li>
+            <li><a href={localizeHref('/stories')} class="hover:text-kailash-gold">朝圣故事</a></li>
+            <li><a href={localizeHref('/gallery')} class="hover:text-kailash-gold">图库</a></li>
           </ul>
         </div>
 
         <div>
           <h4 class="font-medium mb-4">服务</h4>
           <ul class="space-y-2 text-gray-400 text-sm">
-            <li><a href="/packages" class="hover:text-kailash-gold">🐎 朝圣套餐</a></li>
-            <li><a href="/ebook" class="hover:text-kailash-gold">📖 权威指南</a></li>
-            <li><a href="/consulting" class="hover:text-kailash-gold">💼 咨询服务</a></li>
-            <li><a href="/faq" class="hover:text-kailash-gold">常见问题</a></li>
-            <li><a href="/about" class="hover:text-kailash-gold">关于我们</a></li>
-            <li><a href="/contact" class="hover:text-kailash-gold">联系我们</a></li>
+            <li><a href={localizeHref('/packages')} class="hover:text-kailash-gold">🐎 朝圣套餐</a></li>
+            <li><a href={localizeHref('/ebook')} class="hover:text-kailash-gold">📖 权威指南</a></li>
+            <li><a href={localizeHref('/consulting')} class="hover:text-kailash-gold">💼 咨询服务</a></li>
+            <li><a href={localizeHref('/faq')} class="hover:text-kailash-gold">常见问题</a></li>
+            <li><a href={localizeHref('/about')} class="hover:text-kailash-gold">关于我们</a></li>
+            <li><a href={localizeHref('/contact')} class="hover:text-kailash-gold">联系我们</a></li>
           </ul>
         </div>
 
@@ -268,8 +290,8 @@ const navItems = [
           <p class="text-gray-400 text-sm">kailash2026Lucas@outlook.com</p>
           <p class="text-gray-400 text-sm mt-2">微信：Kailash2026</p>
           <ul class="space-y-2 text-gray-400 text-sm mt-3">
-            <li><a href="/privacy" class="hover:text-kailash-gold">隐私政策</a></li>
-            <li><a href="/terms" class="hover:text-kailash-gold">服务条款</a></li>
+            <li><a href={localizeHref('/privacy')} class="hover:text-kailash-gold">隐私政策</a></li>
+            <li><a href={localizeHref('/terms')} class="hover:text-kailash-gold">服务条款</a></li>
           </ul>
         </div>
       </div>
@@ -286,6 +308,8 @@ const navItems = [
   </footer>
 
   <NewsletterPopup />
+
+  <VercelAnalytics />
 
   <script define:vars={{ index: JSON.stringify(searchIndex) }}>
     const blogSearchIndex = JSON.parse(index);

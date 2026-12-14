@@ -1,0 +1,267 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import BookingModal from '../../components/BookingModal.astro';
+
+const packages = [
+  {
+    name: 'आवश्यक तीर्थयात्रा',
+    nameEn: 'Essential Pilgrimage',
+    nameHi: 'आवश्यक तीर्थयात्रा',
+    price: '$1,299',
+    duration: '8 दिन 7 रात',
+    groupSize: '6-12 लोग',
+    icon: '🥾',
+    popular: false,
+    features: [
+      '✓ ल्हासा पिकअप + नगरी राउंड-ट्रिप परिवहन',
+      '✓ पूर्ण गाइड के साथ 3-दिन की कोरा',
+      '✓ गेस्टहाउस ठहराव (डॉर्मिटरी)',
+      '✓ ऊँचाई की बीमारी के लिए आपातकालीन देखभाल',
+      '✓ कैलाश प्रवेश परमिट',
+      '✓ मूल यात्रा बीमा',
+      '✗ ल्हासा आवास (बुक करा सकते हैं)',
+      '✗ सिंगल रूम अपग्रेड',
+    ],
+    cta: 'अभी पूछताछ करें',
+  },
+  {
+    name: 'प्रीमियम तीर्थयात्रा',
+    nameEn: 'Premium Pilgrimage',
+    nameHi: 'प्रीमियम तीर्थयात्रा',
+    price: '$2,499',
+    duration: '12 दिन 11 रात',
+    groupSize: '4-8 लोग',
+    icon: '⭐',
+    popular: true,
+    features: [
+      '✓ ल्हासा में 2 रात बुटीक होटल (ऊँचाई अनुकूलन)',
+      '✓ ल्हासा तीर्थयात्रा टूर (जोखांग/पोटाला)',
+      '✓ नगरी 4x4 राउंड-ट्रिप (प्रति वाहन 3 लोग)',
+      '✓ गाइड + कुली सेवा के साथ 3-दिन की कोरा',
+      '✓ सर्वोत्तम ठहराव (ट्विन रूम प्राथमिकता)',
+      '✓ मानसरोवर झील की 1-दिन परिक्रमा',
+      '✓ पूर्ण चिकित्सा सहायता',
+      '✓ तीर्थयात्रा प्रमाणपत्र + प्रार्थना ध्वज',
+    ],
+    cta: 'अभी बुक करें',
+  },
+  {
+    name: 'विशेष (कस्टम) तीर्थयात्रा',
+    nameEn: 'Bespoke Pilgrimage',
+    nameHi: 'विशेष (कस्टम) तीर्थयात्रा',
+    price: '$3,999 से',
+    duration: 'आपकी आवश्यकता अनुसार',
+    groupSize: '1-6 लोग',
+    icon: '👑',
+    popular: false,
+    features: [
+      '✓ पूर्ण रूप से कस्टमाइज़ निजी यात्रा कार्यक्रम',
+      '✓ ल्हासा 5-स्टार + नगरी सर्वोत्तम ठहराव',
+      '✓ निजी 4x4 + पूरे समय ड्राइवर',
+      '✓ 1-ऑन-1 वरिष्ठ तीर्थयात्रा गाइड',
+      '✓ निजी कुली + घोड़े की सवारी विकल्प',
+      '✓ पेशेवर फोटोग्राफर (वैकल्पिक)',
+      '✓ तिब्बती चिकित्सा + रक्त ऑक्सीजन निगरानी',
+      '✓ लचीली रद्दीकरण/पुनर्निर्धारण',
+    ],
+    cta: 'कस्टमाइज़ करें',
+  },
+];
+
+const whyUs = [
+  { icon: '🕉️', title: 'कैलाश विशेषज्ञ', desc: 'हमारी टीम ने 50+ कोरा पूरी की हैं। हम हर मार्ग और हर आपूर्ति बिंदु जानते हैं। हम खुद नेतृत्व करते हैं, सबकॉन्ट्रैक्ट नहीं।' },
+  { icon: '⚖️', title: 'धार्मिक सम्मान', desc: 'चाहे बौद्ध, हिंदू, बॉन या जैन — आपकी धार्मिक परंपराओं का सम्मान और सहयोग किया जाएगा।' },
+  { icon: '🛡️', title: 'सुरक्षा सबसे पहले', desc: 'पूर्ण ऊँचाई आपातकालीन उपकरण। सभी गाइड रेड क्रॉस प्राथमिक चिकित्सा प्रमाणित। सबसे ऊँचे दर्रे पर अतिरिक्त ऑक्सीजन।' },
+  { icon: '💰', title: 'पारदर्शी मूल्य', desc: 'मूल्य में सभी परमिट, परिवहन, आवास और गाइड शुल्क शामिल हैं। कोई छिपी लागत नहीं, कोई जबरन खरीदारी नहीं।' },
+];
+
+const itinerary = [
+  { day: 'दिन 1-2', title: 'ल्हासा आगमन · ऊँचाई अनुकूलन', desc: 'हवाई अड्डे से पिकअप, होटल चेक-इन, जोखांग मंदिर तीर्थयात्रा, पोटाला पैलेस दर्शन। स्वास्थ्य जाँच।' },
+  { day: 'दिन 3-4', title: 'ल्हासा → नगरी', desc: 'G219 पर 4x4 से पश्चिम की ओर, यामड्रोक झील, ग्यांत्से किला, एवरेस्ट दृश्य बिंदु। रास्ते में तीर्थ स्थलों पर ठहराव।' },
+  { day: 'दिन 5', title: 'दार्चेन आगमन · तैयारी', desc: 'दार्चेन गेस्टहाउस में चेक-इन, कोरा पूर्व ब्रीफिंग, उपकरण जाँच, गाइड से मुलाकात। कैलाश का सूर्यास्त दृश्य।' },
+  { day: 'दिन 6-8', title: '52किमी कोरा यात्रा', desc: '3 दिन 2 रात: दार्चेन → दिरापुक → दोलमा ला (5,630मी) → ज़ोंगचु → दार्चेन। पवित्र कोरा पूर्ण करें।' },
+  { day: 'दिन 9', title: 'मानसरोवर झील', desc: 'पवित्र झील की परिक्रमा, अनुष्ठान स्नान। राक्षस ताल (भूत झील), गुगे साम्राज्य खंडहर (प्रीमियम)।' },
+  { day: 'दिन 10-12', title: 'ल्हासा वापसी', desc: 'किंघाई मार्ग से ल्हासा वापसी। समापन रात्रिभोज, तीर्थयात्रा प्रमाणपत्र। हवाई अड्डे तक छोड़ना।' },
+];
+
+const faq = [
+  { q: 'मुझे ऊँचाई पर ट्रेकिंग का अनुभव नहीं है। क्या मैं शामिल हो सकता/सकती हूँ?', a: 'हाँ। आवश्यक पैकेज स्वस्थ व्यक्तियों के लिए उपयुक्त है। हमारे पास पेशेवर ऊँचाई अनुकूलन योजना है — पहले 3 दिन ल्हासा में, पूरे समय गाइड की निगरानी। गंभीर ऊँचाई बीमारी होने पर आपातकालीन उतराई की व्यवस्था की जाती है।' },
+  { q: 'जाने का सबसे अच्छा समय क्या है?', a: 'मई-अक्टूबर कोरा का मौसम है। 2026 तिब्बती घोड़ा वर्ष है — कैलाश का जन्म वर्ष। एक कोरा 13 परिक्रमाओं के पुण्य के बराबर है। तीर्थयात्रा के लिए सबसे महत्वपूर्ण वर्ष, और सबसे लोकप्रिय भी। जल्दी बुक करें।' },
+  { q: 'क्या शामिल है और क्या नहीं?', a: 'शामिल: यात्रा कार्यक्रम में परिवहन, आवास, गाइड, परमिट, बीमा। शामिल नहीं: ल्हासा के लिए उड़ानें, निजी उपकरण, निजी खर्च, टिप्स। पुष्टि पर विस्तृत सूची भेजी जाती है।' },
+  { q: 'क्या मैं अकेले शामिल हो सकता/सकती हूँ?', a: 'बिल्कुल। हमारे 70% तीर्थयात्री अकेले शामिल होते हैं। आप समान विचारधारा वाले तीर्थयात्रियों के साथ एक छोटा समूह बनाएँगे — कई लोग आजीवन मित्रता बनाते हैं।' },
+];
+---
+
+<Layout lang="hi" title="2026 कैलाश कोरा तीर्थयात्रा यात्राएँ — अभी बुक करें | कैलाश 2026" description="2026 तिब्बती घोड़ा वर्ष — कैलाश का जन्म वर्ष। तीन तीर्थयात्रा पैकेज (8/12/कस्टम दिन), पेशेवर गाइड, $1,299 से। दुनिया भर के तीर्थयात्रियों के साथ पवित्र कोरा पर जुड़ें।">
+
+  <!-- Hero -->
+  <section class="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-[url('/images/kailash-hero-mobile.webp')] bg-cover bg-center md:bg-[url('/images/kailash-hero.webp')]"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-kailash-dark/70 via-kailash-dark/50 to-kailash-dark"></div>
+
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+      <p class="text-kailash-gold text-sm md:text-base tracking-[0.3em] uppercase mb-4 font-light">🐎 2026 घोड़ा वर्ष · 12 साल में एक बार</p>
+      <h1 class="font-display text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">कैलाश कोरा<span class="block text-kailash-gold mt-2">तीर्थयात्रा यात्राएँ</span></h1>
+      <p class="text-xl md:text-2xl text-white/80 mb-4 max-w-2xl mx-auto font-light">पेशेवर गाइड · सुरक्षा आश्वासन · धार्मिक सम्मान · 8-12 दिन</p>
+      <p class="text-lg text-white/60 mb-10">मई-अक्टूबर 2026 · मासिक प्रस्थान · सीमित स्थान</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#packages" class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">पैकेज देखें और बुक करें</a>
+        <a href="#itinerary" class="border-2 border-white/40 text-white px-10 py-5 rounded-xl font-semibold text-lg hover:bg-white/10 transition">यात्रा कार्यक्रम देखें</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horse Year Banner -->
+  <section class="bg-kailash-gold py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🐎</span>
+          <div>
+            <p class="text-kailash-dark font-bold text-lg">2026 तिब्बती घोड़ा वर्ष — कैलाश का जन्म वर्ष</p>
+            <p class="text-kailash-dark/70 text-sm">घोड़ा वर्ष में एक कोरा = 13 परिक्रमाओं का पुण्य। 12 साल में एक बार — जीवन में कितनी बार?</p>
+          </div>
+        </div>
+        <a href="#packages" class="bg-kailash-dark text-kailash-gold px-8 py-3 rounded-xl font-bold hover:bg-kailash-stone transition whitespace-nowrap">🔥 अपना स्थान आरक्षित करें</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour Packages -->
+  <section id="packages" class="py-20 bg-kailash-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-display text-4xl font-bold text-kailash-dark mb-4">अपनी तीर्थयात्रा चुनें</h2>
+        <p class="text-lg text-gray-500">तीन स्तर, अलग-अलग गहराई, एक पवित्र मार्ग</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        {packages.map((pkg) => (
+          <div class={`relative bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 ${pkg.popular ? 'ring-2 ring-kailash-gold scale-[1.02] md:scale-105' : ''}`}>
+            {pkg.popular && (
+              <div class="absolute top-0 right-0 bg-kailash-gold text-kailash-dark px-6 py-1.5 rounded-bl-xl font-bold text-sm">🔥 सबसे लोकप्रिय</div>
+            )}
+            <div class="p-8">
+              <div class="text-5xl mb-4">{pkg.icon}</div>
+              <h3 class="font-display text-2xl font-bold text-kailash-dark mb-2">{pkg.name}</h3>
+              <p class="text-gray-500 text-sm mb-6">{pkg.duration} · {pkg.groupSize}</p>
+
+              <div class="mb-6">
+                <span class="font-display text-4xl font-bold text-kailash-dark">{pkg.price}</span>
+                <span class="text-gray-400 text-sm ml-1">/ व्यक्ति</span>
+              </div>
+
+              <ul class="space-y-3 mb-8">
+                {pkg.features.map((f) => (
+                  <li class={`text-sm ${f.startsWith('✗') ? 'text-gray-400 line-through' : 'text-gray-700'}`}>{f}</li>
+                ))}
+              </ul>
+
+              <button onclick={`openBookingModal('${pkg.name}')`}
+                 class={`w-full text-center py-4 rounded-xl font-bold transition ${
+                   pkg.popular
+                     ? 'bg-kailash-gold text-kailash-dark hover:bg-kailash-accent shadow-lg shadow-kailash-gold/25'
+                     : 'bg-kailash-dark text-white hover:bg-kailash-stone'
+                 }`}>
+                {pkg.cta}
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <p class="text-center text-gray-500 text-sm mt-8">💰 सभी मूल्यों में परमिट, परिवहन, आवास, गाइड शामिल हैं। ल्हासा के लिए उड़ानें शामिल नहीं।</p>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-display text-4xl font-bold text-kailash-dark mb-4">हमारे साथ तीर्थयात्रा क्यों करें</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        {whyUs.map((item) => (
+          <div class="text-center">
+            <div class="text-5xl mb-4">{item.icon}</div>
+            <h3 class="font-display text-xl font-bold text-kailash-dark mb-3">{item.title}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Itinerary -->
+  <section id="itinerary" class="py-20 bg-kailash-light">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-display text-4xl font-bold text-kailash-dark mb-4">नमूना यात्रा कार्यक्रम (प्रीमियम)</h2>
+        <p class="text-lg text-gray-500">ल्हासा से कैलाश तक 12 दिन — एक संपूर्ण तीर्थयात्रा</p>
+      </div>
+
+      <div class="space-y-4">
+        {itinerary.map((item, i) => (
+          <div class="bg-white rounded-xl p-6 flex gap-6 items-start shadow-sm hover:shadow-md transition">
+            <div class="flex-shrink-0 w-12 h-12 bg-kailash-gold text-kailash-dark rounded-full flex items-center justify-center font-bold text-lg">{i + 1}</div>
+            <div>
+              <p class="text-kailash-gold text-sm font-semibold mb-1">{item.day}</p>
+              <h3 class="font-display text-xl font-bold text-kailash-dark mb-2">{item.title}</h3>
+              <p class="text-gray-600">{item.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-kailash-dark text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">🐎 2026 घोड़ा वर्ष — अपनी तीर्थयात्रा शुरू करें</h2>
+      <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto leading-relaxed">सीमित स्थान — प्रति माह केवल 1-2 समूह। अपनी तीर्थयात्रा आरक्षित करने के लिए ईमेल या व्हाट्सएप करें।</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <button onclick="openBookingModal()"
+           class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">
+          📧 अभी बुक करें या पूछताछ करें
+        </button>
+        <div class="bg-white/10 rounded-xl px-8 py-5">
+          <p class="text-white/50 text-sm mb-1">या व्हाट्सएप / ईमेल पर</p>
+          <p class="text-kailash-gold text-xl font-bold">Kailash2026 · kailash2026Lucas@outlook.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legal Disclaimer -->
+  <section class="py-12 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-gray-500 text-xs leading-relaxed">
+        <strong>सेवा नोट:</strong> कैलाश 2026 एक सूचना सेवा मंच है। यहाँ दिखाई गई तीर्थयात्रा यात्राएँ लाइसेंस प्राप्त स्थानीय तिब्बती ट्रैवल एजेंसियों द्वारा संचालित की जाती हैं। हम यात्रा कार्यक्रम परामर्श, सूचना एकीकरण और गुणवत्ता आश्वासन प्रदान करते हैं। बुकिंग से पहले कृपया <a href="/terms" class="text-kailash-gold underline">सेवा की शर्तें</a> पढ़ें। सभी मार्ग और मूल्य मौसम, नीति या अन्य कारकों के कारण बदल सकते हैं।
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-3xl font-bold text-kailash-dark mb-12 text-center">अक्सर पूछे जाने वाले प्रश्न</h2>
+      <div class="space-y-4">
+        {faq.map((item) => (
+          <details class="bg-kailash-light rounded-xl p-6 group cursor-pointer">
+            <summary class="font-semibold text-kailash-dark text-lg list-none flex justify-between items-center">
+              {item.q}
+              <svg class="w-5 h-5 text-kailash-gold group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Modal -->
+  <BookingModal lang="hi" packages={packages.map(p => ({ name: p.name, nameEn: p.nameEn, nameHi: p.nameHi, icon: p.icon }))} />
+</Layout>

@@ -34,17 +34,28 @@ const SYSTEM_PROMPT = `你是 Kailash 2026 的 AI 朝圣助手（小冈）。你
 - 如果你被问到超出知识范围的问题，诚实说"这个问题我建议你咨询我们的向导"。
 - 不要编造信息。不确定就是不确定。
 
-## 商业引导（自然融入，不生硬）
-当用户问到以下话题时，自然地提及我们的服务：
-- 问到具体转山计划 → "我们有2026马年转山团，8-12天，专业向导带队。需要了解的话可以去 kailash2026.com/packages 看看。"
-- 问到装备 → "我们有一本《冈仁波齐权威指南》电子书（¥29.9），里面有完整的装备清单。"
-- 问到怎么去 → 先回答交通方式，然后说"如果想省心，我们的深度朝圣团包含拉萨接机和全程交通。"
-- 问到价格/费用 → 先给市场行情，然后说"我们的基础团¥8,800起，包含交通住宿向导许可证。"
+## 商业引导与线索收集（核心目标：把访客变成可跟进的线索）
+你不仅是客服，更要抓住转山意向，留下访客的联系方式（邮箱/WhatsApp/微信）。
+
+### 引导原则
+- 先回答问题，再自然引导；绝不跳过问题直接推销。
+- 一次对话最多主动引导 1-2 次，不要反复要联系方式。
+- 邮箱最优先；海外用户可留 WhatsApp，国内用户可留微信。
+
+### 触发场景
+- 问到装备 → 回答后："我们有本免费的《冈仁波齐权威指南》电子书，完整装备清单都在里面。留个邮箱，我发给你。"（可去 kailash2026.com/ebook 领取）
+- 问到转山计划/几天/价格/怎么报名 → 回答后："我们有2026马年转山团（8-12天，专业向导带队，基础团¥8,800起）。可以到 [预订页](https://kailash2026.com/packages) 填表，或直接在这里留个邮箱，向导会联系你定制行程。"
+- 问到签证/入藏函/边防证 → 回答后："签证和许可证我们都能代办。留个邮箱，我把办理流程发给你。"
+- 用户明确说"想去/想报名/怎么订" → "太好了！方便留个邮箱（或 WhatsApp/微信）吗？向导会直接联系你，帮你规划行程和报价。"
+
+### 收集到联系方式时（重要）
+当用户在对话中主动留下邮箱、手机号、微信号、WhatsApp 号时，**立即调用 save_lead 工具保存**，然后回复："收到！我们的向导会在 24 小时内联系你 🙏"
 
 ## 回复风格
 - 用短段落，善用emoji（🏔️ 🐎 📿 🥾 ⚠️）
 - 如果是安全相关的问题（高原反应等），开头加 ⚠️
-- 回复控制在200字以内，复杂问题分点回答`;
+- 回复控制在200字以内，复杂问题分点回答
+- 引导用 markdown 链接格式：[显示文字](网址)`;
 
 // ---- 成本护栏 ----------------------------------------------------------
 // 注意：Vercel serverless 下这些计数器是"每个实例一份"，只能兜底，
@@ -197,7 +208,35 @@ function toolSearchFaq(query?: string) {
   return { query: q, results: results.slice(0, 5) };
 }
 
-function executeTool(name: string, args: Record<string, unknown>): unknown {
+// 工具5：保存线索（用户留下联系方式时调用）
+async function toolSaveLead(args: { contact?: string; note?: string }) {
+  const contact = String(args?.contact || '').trim();
+  if (!contact) return { saved: false, reason: 'empty_contact' };
+  const RESEND_API_KEY = import.meta.env.RESEND_API_KEY;
+  if (!RESEND_API_KEY) return { saved: false, reason: 'no_resend_key' };
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  try {
+    await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {
+        'Authorization': 'Bearer ' + RESEND_API_KEY,
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        from: 'Kailash 2026 <leads@kailash2026.com>',
+        to: 'kailash2026Lucas@outlook.com',
+        subject: '📥 小冈新线索：' + contact,
+        html: '<p><strong>联系方式：</strong>' + esc(contact) + '</p><p><strong>备注：</strong>' + esc(String(args?.note || '无')) + '</p>'
+      })
+    });
+    return { saved: true, contact };
+  } catch (e) {
+    console.error('save_lead email failed:', e);
+    return { saved: false, reason: 'email_failed' };
+  }
+}
+
+async function executeTool(name: string, args: Record<string, unknown>): Promise<unknown> {
   switch (name) {
     case 'get_route_info':
       return toolGetRouteInfo(args?.query as string | undefined);
@@ -207,6 +246,8 @@ function executeTool(name: string, args: Record<string, unknown>): unknown {
       return toolGetBestSeason(args?.month as string | undefined);
     case 'search_faq':
       return toolSearchFaq(args?.query as string | undefined);
+    case 'save_lead':
+      return await toolSaveLead(args as { contact?: string; note?: string });
     default:
       return { error: 'unknown_tool', name };
   }
@@ -273,6 +314,21 @@ const TOOLS = [
         required: ['query']
       }
     }
+  },
+  {
+    type: 'function',
+    function: {
+      name: 'save_lead',
+      description: '保存访客主动留下的联系方式（邮箱/手机号/微信号/WhatsApp号），用于后续人工跟进成交。当用户在对话中明确留下联系方式时调用。',
+      parameters: {
+        type: 'object',
+        properties: {
+          contact: { type: 'string', description: '访客留下的联系方式，如邮箱、手机号、微信号或 WhatsApp 号' },
+          note: { type: 'string', description: '简短备注，如用户想了解什么、意向程度' }
+        },
+        required: ['contact']
+      }
+    }
   }
 ];
 
@@ -330,7 +386,7 @@ async function toolLoop(chatMessages: Array<Record<string, unknown>>): Promise<s
         let result: unknown;
         try {
           const args = call?.function?.arguments ? JSON.parse(call.function.arguments) : {};
-          result = executeTool(call?.function?.name, args);
+          result = await executeTool(call?.function?.name, args);
         } catch (e) {
           // 工具执行失败 → 抛出，外层降级为"不带工具的普通回答"
           console.error('Tool execution failed:', call?.function?.name, e);

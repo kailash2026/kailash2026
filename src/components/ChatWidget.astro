@@ -181,6 +181,12 @@
     border-bottom-left-radius: 4px;
   }
 
+  .chat-bubble a.chat-link {
+    color: #B8956A;
+    text-decoration: underline;
+    word-break: break-all;
+  }
+
   .chat-typing {
     display: flex;
     gap: 4px;
@@ -296,10 +302,33 @@
       if (e.key === 'Escape' && isOpen) close();
     });
 
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function renderText(text) {
+      let t = String(text);
+      const links = [];
+      // markdown 链接 [文字](url) → 先抽成占位符，避免被后续处理干扰
+      t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, function (m, label, url) {
+        links.push({ label: label, url: url });
+        return '\u0000L' + (links.length - 1) + '\u0000';
+      });
+      t = escapeHtml(t);
+      // 裸 URL 转链接
+      t = t.replace(/(https?:\/\/[A-Za-z0-9\-._~:/?#@!$&'()*+,;=%]+)/g, '<a href="$1" target="_blank" rel="noopener" class="chat-link">$1</a>');
+      // 恢复 markdown 链接
+      t = t.replace(/\u0000L(\d+)\u0000/g, function (m, i) {
+        const l = links[Number(i)];
+        return '<a href="' + escapeHtml(l.url) + '" target="_blank" rel="noopener" class="chat-link">' + escapeHtml(l.label) + '</a>';
+      });
+      return t.replace(/\n/g, '<br/>');
+    }
+
     function addMessage(text, role) {
       const div = document.createElement('div');
       div.className = 'chat-msg ' + role;
-      div.innerHTML = '<div class="chat-bubble">' + text.replace(/\n/g, '<br/>') + '</div>';
+      div.innerHTML = '<div class="chat-bubble">' + renderText(text) + '</div>';
       messages.appendChild(div);
       messages.scrollTop = messages.scrollHeight;
     }

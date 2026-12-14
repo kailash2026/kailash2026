@@ -62,8 +62,8 @@ export const POST: APIRoute = async ({ request }) => {
         body: JSON.stringify({
           from: 'Kailash 2026 <notify@kailash2026.com>',
           to: 'kailash2026Lucas@outlook.com',
-          subject: `💰 电子书新订单：${email}`,
-          html: `<p><strong>${email}</strong> 购买了电子书（${method || '未指定支付方式'}）。</p>`,
+          subject: `📥 电子书新线索：${email}`,
+          html: `<p><strong>${email}</strong> 领取了免费电子书。</p>`,
         }),
       });
     }

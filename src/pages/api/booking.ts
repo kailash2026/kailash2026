@@ -72,7 +72,7 @@ export const POST: APIRoute = async ({ request }) => {
             'Authorization': `Bearer ${DEEPSEEK_API_KEY}`,
           },
           body: JSON.stringify({
-            model: 'deepseek-chat',
+            model: 'deepseek-v4-pro',
             messages: [
               {
                 role: 'system',
@@ -99,6 +99,7 @@ export const POST: APIRoute = async ({ request }) => {
             ],
             max_tokens: 500,
             temperature: 0.7,
+            thinking: { type: 'disabled' },
           }),
         });
 
