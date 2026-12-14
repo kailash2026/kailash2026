@@ -29,7 +29,22 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
 
       - name: Deploy to Vercel (production)
-        run: npx vercel@latest deploy --prod --prebuilt --yes --token="${{ secrets.VERCEL_TOKEN }}"
+        id: deploy
+        continue-on-error: true
+        run: |
+          npx --yes vercel@latest deploy --prod --prebuilt --yes --token="${{ secrets.VERCEL_TOKEN }}" > /tmp/deploy.log 2>&1
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
         env:
           VERCEL_ORG_ID: team_jErNXJaQLiwpvp7d1F3eeSz7
           VERCEL_PROJECT_ID: prj_QGzMQLPZTeILo8jJh4mkCNX1Wptv
+
+      - name: Check deploy result
+        if: always()
+        run: |
+          code="${{ steps.deploy.outputs.exit_code }}"
+          if [ "$code" = "0" ]; then
+            echo "Deploy succeeded"
+          else
+            echo "::error::Deploy failed (exit $code): $(grep -vi 'warning' /tmp/deploy.log | tail -12 | tr '\n' ' ' | head -c 1500)"
+            exit 1
+          fi
