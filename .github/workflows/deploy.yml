@@ -15,8 +15,14 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
+
+      - name: Check VERCEL_TOKEN secret
+        if: ${{ secrets.VERCEL_TOKEN == '' }}
+        run: |
+          echo "::error::VERCEL_TOKEN 密钥为空或未设置。请在 GitHub 仓库 → Settings → Secrets and variables → Actions，添加名为 VERCEL_TOKEN 的密钥（值填 Vercel 的 token）。"
+          exit 1
 
       - name: Install dependencies
         run: npm ci
