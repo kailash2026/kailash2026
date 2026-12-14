@@ -18,11 +18,18 @@ jobs:
           node-version: '22'
           cache: 'npm'
 
-      - name: Check VERCEL_TOKEN secret
-        if: ${{ secrets.VERCEL_TOKEN == '' }}
+      - name: Check required secrets
         run: |
-          echo "::error::VERCEL_TOKEN 密钥为空或未设置。请在 GitHub 仓库 → Settings → Secrets and variables → Actions，添加名为 VERCEL_TOKEN 的密钥（值填 Vercel 的 token）。"
-          exit 1
+          missing=""
+          if [ -z "${{ secrets.VERCEL_TOKEN }}" ]; then missing="$missing VERCEL_TOKEN"; fi
+          if [ -z "${{ secrets.RESEND_API_KEY }}" ]; then missing="$missing RESEND_API_KEY"; fi
+          if [ -z "${{ secrets.RESEND_FROM_EMAIL }}" ]; then missing="$missing RESEND_FROM_EMAIL"; fi
+          if [ -z "${{ secrets.DEEPSEEK_API_KEY }}" ]; then missing="$missing DEEPSEEK_API_KEY"; fi
+          if [ -n "$missing" ]; then
+            echo "::error::以下密钥为空或未设置，请在仓库 Settings → Secrets and variables → Actions 补齐：$missing"
+            exit 1
+          fi
+          echo "All required secrets present"
 
       - name: Install dependencies
         run: npm ci
