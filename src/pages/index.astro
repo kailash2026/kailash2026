@@ -21,11 +21,11 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.lang === 'zh
       <div data-lang-content="zh">
         <p class="text-kailash-gold text-sm md:text-base tracking-[0.3em] uppercase mb-4 font-light">🐎 2026 藏历马年 · 十二年一遇</p>
         <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-tight">冈仁波齐<span class="block text-kailash-gold mt-2">2026</span></h1>
-        <p class="text-xl md:text-2xl text-white/80 mb-4 max-w-3xl mx-auto font-light leading-relaxed">四大宗教共同的圣地 — 专业朝圣团、深度攻略、权威指南</p>
+        <p class="text-xl md:text-2xl text-white/80 mb-4 max-w-3xl mx-auto font-light leading-relaxed">四大宗教共同的圣地 — 深度攻略、转山路线、权威指南</p>
         <p class="text-lg text-white/60 mb-8">藏传佛教 · 印度教 · 苯教 · 耆那教</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/packages" class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">🐎 2026 朝圣团</a>
-          <a href="/guide" class="border-2 border-white/30 text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition">朝圣攻略</a>
+          <a href="/guide" class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">朝圣攻略</a>
+          <a href="/routes" class="border-2 border-white/30 text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition">转山路线</a>
         </div>
       </div>
 
@@ -33,11 +33,11 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.lang === 'zh
       <div data-lang-content="en" style="display: none;">
         <p class="text-kailash-gold text-sm md:text-base tracking-[0.3em] uppercase mb-4 font-light">🐎 2026 Horse Year · Once Every 12 Years</p>
         <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-tight">Mount Kailash<span class="block text-kailash-gold mt-2">2026</span></h1>
-        <p class="text-xl md:text-2xl text-white/80 mb-4 max-w-3xl mx-auto font-light leading-relaxed">Sacred to Four Religions — Guided Tours, Expert Guides, Premium Resources</p>
+        <p class="text-xl md:text-2xl text-white/80 mb-4 max-w-3xl mx-auto font-light leading-relaxed">Sacred to Four Religions — Expert Guides, Sacred Routes, Premium Resources</p>
         <p class="text-lg text-white/60 mb-8">Tibetan Buddhism · Hinduism · Bön · Jainism</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/packages" class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">🐎 2026 Pilgrimage Tours</a>
-          <a href="/guide" class="border-2 border-white/30 text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition">Pilgrim Guide</a>
+          <a href="/guide" class="bg-kailash-gold text-kailash-dark px-10 py-5 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25">Pilgrim Guide</a>
+          <a href="/routes" class="border-2 border-white/30 text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition">Sacred Routes</a>
         </div>
       </div>
       
@@ -65,44 +65,6 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.lang === 'zh
         <div><p class="text-3xl md:text-4xl font-bold text-kailash-gold">4</p><p class="text-white/60 text-sm mt-1">Sacred Traditions</p></div>
       </div>
       
-    </div>
-  </section>
-
-  <!-- 2026 Horse Year Tour CTA -->
-  <section class="py-16 bg-white border-b border-gray-100">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-gradient-to-r from-kailash-dark to-kailash-stone rounded-3xl p-8 md:p-12 shadow-xl">
-        <div class="flex flex-col lg:flex-row items-center gap-8">
-          <div class="flex-1 text-center lg:text-left">
-            <span class="inline-block bg-kailash-gold/20 text-kailash-gold text-sm font-bold px-4 py-1.5 rounded-full mb-4">
-              <span data-lang-content="zh">🐎 2026 藏历马年 · 十二年一遇</span>
-              <span data-lang-content="en" style="display: none;">🐎 2026 Horse Year · Once Every 12 Years</span>
-            </span>
-            <h2 class="font-display text-3xl md:text-4xl font-bold text-white mb-4">
-              <span data-lang-content="zh">冈仁波齐转山朝圣团</span>
-              <span data-lang-content="en" style="display: none;">Kailash Kora Pilgrimage Tours</span>
-            </h2>
-            <p class="text-white/70 text-lg mb-2 leading-relaxed">
-              <span data-lang-content="zh">8-12天深度体验 · 专业向导带队 · 三档套餐 ¥8,800 起</span>
-              <span data-lang-content="en" style="display: none;">8-12 Day Immersion · Expert Guides · From $1,299</span>
-            </p>
-            <p class="text-white/50 text-sm">
-              <span data-lang-content="zh">马年转山一圈 = 13圈功德。每月发团，名额有限。</span>
-              <span data-lang-content="en" style="display: none;">One Horse Year kora = 13 circuits of merit. Monthly departures, limited spots.</span>
-            </p>
-          </div>
-          <div class="flex-shrink-0 flex flex-col sm:flex-row gap-4">
-            <a href="/packages" class="bg-kailash-gold text-kailash-dark px-8 py-4 rounded-xl font-bold text-lg hover:bg-kailash-accent transition shadow-lg shadow-kailash-gold/25 whitespace-nowrap text-center">
-              <span data-lang-content="zh">查看详情 & 预订</span>
-              <span data-lang-content="en" style="display: none;">View & Book</span>
-            </a>
-            <a href="/guide" class="border-2 border-white/30 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-white/10 transition whitespace-nowrap text-center">
-              <span data-lang-content="zh">先看攻略</span>
-              <span data-lang-content="en" style="display: none;">Read Guide</span>
-            </a>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -382,23 +344,7 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.lang === 'zh
         </h2>
         <div class="divider-gold w-24 mx-auto"></div>
       </div>
-      <div class="grid md:grid-cols-3 gap-8">
-        <!-- Tour Packages -->
-        <div class="bg-kailash-light rounded-2xl p-8 text-center hover-lift border border-kailash-cream">
-          <div class="text-5xl mb-4">🐎</div>
-          <h3 class="font-display text-xl font-bold text-kailash-dark mb-2">
-            <span data-lang-content="zh">2026 朝圣团</span>
-            <span data-lang-content="en" style="display: none;">2026 Pilgrimage Tours</span>
-          </h3>
-          <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-            <span data-lang-content="zh">8-12天深度转山体验，专业向导带队。马年限定，¥8,800起。</span>
-            <span data-lang-content="en" style="display: none;">8-12 day kora immersion with expert guides. Horse Year special. From $1,299.</span>
-          </p>
-          <a href="/packages" class="inline-flex items-center gap-2 bg-kailash-gold text-white px-6 py-3 rounded-lg font-medium hover:bg-kailash-accent transition">
-            <span data-lang-content="zh">查看套餐</span>
-            <span data-lang-content="en" style="display: none;">View Packages</span>
-          </a>
-        </div>
+      <div class="grid md:grid-cols-2 gap-8">
         <!-- Ebook -->
         <div class="bg-kailash-light rounded-2xl p-8 text-center hover-lift border border-kailash-cream">
           <div class="text-5xl mb-4">📖</div>
@@ -407,8 +353,8 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.lang === 'zh
             <span data-lang-content="en" style="display: none;">The Guide</span>
           </h3>
           <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-            <span data-lang-content="zh">45页PDF，13部著作摘要，转山路线+高原防护+四大宗教对比。¥29.9。</span>
-            <span data-lang-content="en" style="display: none;">45-page PDF with 13 book summaries, route guide, altitude protection. $4.99.</span>
+            <span data-lang-content="zh">45页PDF，13部著作摘要，转山路线+高原防护+四大宗教对比。免费领取。</span>
+            <span data-lang-content="en" style="display: none;">45-page PDF with 13 book summaries, route guide, altitude protection. Free.</span>
           </p>
           <a href="/ebook" class="inline-flex items-center gap-2 bg-kailash-dark text-white px-6 py-3 rounded-lg font-medium hover:bg-kailash-stone transition">
             <span data-lang-content="zh">了解详情</span>
