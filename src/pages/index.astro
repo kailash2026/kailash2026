@@ -344,7 +344,7 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.lang === 'zh
         </h2>
         <div class="divider-gold w-24 mx-auto"></div>
       </div>
-      <div class="grid md:grid-cols-2 gap-8">
+      <div class="grid md:grid-cols-1 max-w-md mx-auto gap-8">
         <!-- Ebook -->
         <div class="bg-kailash-light rounded-2xl p-8 text-center hover-lift border border-kailash-cream">
           <div class="text-5xl mb-4">📖</div>
@@ -359,22 +359,6 @@ const latestPosts = (await getCollection('blog', ({ data }) => data.lang === 'zh
           <a href="/ebook" class="inline-flex items-center gap-2 bg-kailash-dark text-white px-6 py-3 rounded-lg font-medium hover:bg-kailash-stone transition">
             <span data-lang-content="zh">了解详情</span>
             <span data-lang-content="en" style="display: none;">Learn More</span>
-          </a>
-        </div>
-        <!-- Consulting -->
-        <div class="bg-kailash-light rounded-2xl p-8 text-center hover-lift border border-kailash-cream">
-          <div class="text-5xl mb-4">💼</div>
-          <h3 class="font-display text-xl font-bold text-kailash-dark mb-2">
-            <span data-lang-content="zh">一对一咨询</span>
-            <span data-lang-content="en" style="display: none;">1-on-1 Consulting</span>
-          </h3>
-          <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-            <span data-lang-content="zh">路线规划、学术研究、内容合作。专家级服务，¥500起。</span>
-            <span data-lang-content="en" style="display: none;">Route planning, academic research, content partnership. From $75.</span>
-          </p>
-          <a href="/consulting" class="inline-flex items-center gap-2 bg-kailash-dark text-white px-6 py-3 rounded-lg font-medium hover:bg-kailash-stone transition">
-            <span data-lang-content="zh">立即咨询</span>
-            <span data-lang-content="en" style="display: none;">Consult Now</span>
           </a>
         </div>
       </div>

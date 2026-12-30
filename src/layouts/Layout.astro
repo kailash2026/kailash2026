@@ -74,9 +74,7 @@ const navItems = [
   { label: '🔥 རྟ་ལོ།', labelZh: '🔥 马年专题', labelEn: '🔥 Horse Year', labelHi: '🔥 घोड़ा वर्ष', labelJa: '🔥 馬年特集', href: '/horse-year-2026' },
   { label: '🤖', labelZh: '🤖 生活助手', labelEn: '🤖 Assistant', labelHi: '🤖 सहायक', labelJa: '🤖 アシスタント', href: '/assistant' },
   { label: 'ཟུང་བྲལ།', labelZh: '常见问题', labelEn: 'FAQ', labelHi: 'सामान्य प्रश्न', labelJa: 'よくある質問', href: '/faq' },
-  { label: '💼', labelZh: '💼 咨询服务', labelEn: '💼 Consulting', labelHi: '💼 परामर्श', labelJa: '💼 コンサルティング', href: '/consulting' },
   { label: '📖', labelZh: '📖 权威指南', labelEn: '📖 Guide Book', labelHi: '📖 आधिकारिक गाइड', labelJa: '📖 公式ガイドブック', href: '/ebook' },
-  { label: '🤖', labelZh: '🤖 AI服务', labelEn: '🤖 AI Service', labelHi: '🤖 AI सेवा', labelJa: '🤖 AIサービス', href: '/ai-service' },
   { label: 'ང་ཚོ།', labelZh: '关于我们', labelEn: 'About', labelHi: 'हमारे बारे में', labelJa: '私たちについて', href: '/about' },
   { label: 'འབྲེལ་བ།', labelZh: '联系我们', labelEn: 'Contact', labelHi: 'संपर्क करें', labelJa: 'お問い合わせ', href: '/contact' },
 ];
@@ -276,7 +274,6 @@ const localizeHref = (href: string) => {
           <h4 class="font-medium mb-4">服务</h4>
           <ul class="space-y-2 text-gray-400 text-sm">
             <li><a href={localizeHref('/ebook')} class="hover:text-kailash-gold">📖 权威指南</a></li>
-            <li><a href={localizeHref('/consulting')} class="hover:text-kailash-gold">💼 咨询服务</a></li>
             <li><a href={localizeHref('/faq')} class="hover:text-kailash-gold">常见问题</a></li>
             <li><a href={localizeHref('/about')} class="hover:text-kailash-gold">关于我们</a></li>
             <li><a href={localizeHref('/contact')} class="hover:text-kailash-gold">联系我们</a></li>
