@@ -35,10 +35,10 @@ Directly west of Manasarovar, across a narrow strip of land, lies **Rakshastal**
 Hindus regard Manasarovar as the lake formed from the mind of **Brahma**. It is among the holiest bathing sites in the Himalayas. Tradition holds that bathing in Manasarovar washes away a lifetime of sins, and that drinking its water carries the soul to Shiva's realm after death. Many Indian pilgrims perform snan (ritual bathing), offerings and a parikrama of the lake.
 
 ### Tibetan Buddhism
-The Tibetan name Mapham Yumtso means "Invincible Turquoise Lake". Buddhist tradition connects the lake with the dream of Queen Maya, mother of the Buddha. Buddhists believe circumambulating and bathing in the lake brings great merit.
+The Tibetan name Mapham Yumtso means "Invincible Turquoise Lake". Buddhism regards the lake as the "mother principle", paired with Mount Kailash as the "father principle". Tradition holds that Queen Maya, mother of the Buddha, bathed here to purify herself before giving birth to the Buddha. Buddhists believe circumambulating and bathing in the lake brings great merit.
 
 ### Jainism
-Jains hold that Manasarovar is fed from the base of Mount Meru, and that bathing in or drinking its water purifies the soul.
+The first Jain Tirthankara, Rishabha, is closely linked by tradition to Mount Kailash, and Manasarovar is connected with that tradition as well. A Jain temple stands on the lake's southwest shore, and the lake is an important Jain pilgrimage site outside India.
 
 ### Bön
 Bön tradition also reveres Manasarovar as a holy lake, alongside Mount Kailash, which is a central sacred site for Bön.
@@ -47,9 +47,9 @@ Bön tradition also reveres Manasarovar as a holy lake, alongside Mount Kailash,
 
 ## 3. What Pilgrims Do There
 
-1. **Bathing (snan)** — usually at sunrise on the shore, in designated areas with separate sections for men and women. The water is icy all year; do not enter if you have altitude sickness or a cold.
+1. **Bathing (snan)** — usually at sunrise at the traditional bathing spots on the shore, following local caretakers' guidance. The water is icy all year; do not enter if you have altitude sickness or a cold.
 2. **Taking water home** — many pilgrims fill a small bottle of lake water to keep as holy water at home.
-3. **Lake parikrama** — a full circuit is about **90 km**, taking 3–4 days on foot, with very basic accommodation (monastery guesthouses and simple tent camps). Most group tours stop for half a day to a day at the main lakeside points rather than completing the full circuit.
+3. **Lake parikrama** — a full circuit is about **90 km** (sources vary between 85 and 100 km), taking 3–4 days on foot, with very basic accommodation (monastery guesthouses and simple tent camps). Hindus and Buddhists walk clockwise; Bön practitioners walk anticlockwise. Most group tours stop for half a day to a day at the main lakeside points rather than completing the full circuit.
 4. **Visiting monasteries** — **Chiu Gompa**, on a small hill on the lake's western shore, offers superb views of both the lake and Mount Kailash. Nearby are the Trugo hot springs.
 
 ---
@@ -81,7 +81,7 @@ Most tours follow one of two patterns:
 4. **Sun protection** — UV is intense and reflected off the water. Hat, sunglasses and sunscreen are essential.
 5. **Respect local customs** — No photography inside monasteries; do not photograph people bathing without permission; walk clockwise around monasteries and mani stones.
 6. **Environment** — Do not throw anything into the lake; carry all rubbish out. This lake is the spiritual centre for local people.
-7. **Mobile signal** — Most lakeside areas have coverage, but some stretches and villages are weak. Tell someone your plan before setting off.
+7. **Mobile signal** — Some lakeside areas have coverage but it is unreliable; some stretches and villages have weak signal. Tell someone your plan before setting off.
 
 ---
 

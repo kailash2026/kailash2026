@@ -34,10 +34,10 @@ Acclimatization decides success for elderly pilgrims. Err on the slow side:
 1. **Spend 2–3 nights in Lhasa first** (3,650 m). Do not arrive and leave the same day.
 2. **Take 2–3 days to drive from Lhasa to Darchen**, sleeping at lower stops such as Shigatse (3,800 m) and Saga (4,500 m), ascending gradually.
 3. **Rest one full day in Darchen** (4,675 m) — check blood oxygen, sleep and appetite before deciding to start the next day.
-4. The standard outer kora is **3 days, 52 km**:
-   - Day 1: Darchen → Drirapuk Monastery (about 20 km, relatively gentle)
-   - Day 2: Drirapuk → cross Dolma La Pass (5,630 m) → Zutulpuk Monastery (about 22 km, the hardest day)
-   - Day 3: Zutulpuk → Darchen (about 11 km, easy)
+4. The standard outer kora is **3 days, about 52 km** (sources vary slightly on the split):
+   - Day 1: Darchen → Drirapuk Monastery (about 22 km, relatively gentle)
+   - Day 2: Drirapuk → cross Dolma La Pass (5,630 m) → Zutulpuk Monastery (about 18 km, the hardest day)
+   - Day 3: Zutulpuk → Darchen (about 12 km, easy)
 5. For an older parent, shorten Day 1 and **drop any "must finish in X days" target**. If they cannot go on, stop and add rest.
 
 ---
