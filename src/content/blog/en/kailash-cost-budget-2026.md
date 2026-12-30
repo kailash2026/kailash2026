@@ -15,7 +15,7 @@ Three main routes exist, and the price difference between them is huge:
 
 | Route | Cost Range | Duration | Difficulty |
 |-------|:----------:|:--------:|:----------:|
-| Indian Government Yatra (Lipulekh) | ₹45K-80K | 24 days | Hardest (trekking-heavy) |
+| MEA Kailash Mansarovar Yatra (Lipulekh / Nathu La) | ₹2.09L (Lipulekh) / ₹3.31L (Nathu La) | ~22 / ~21 days | Largely motorable; official |
 | Nepal Route (Kathmandu→Lhasa→Kailash) | ₹1.5L-3L | 12-15 days | Moderate |
 | China Route (fly to Lhasa) | ₹2L-3.5L | 8-10 days | Easiest |
 
@@ -23,11 +23,11 @@ Three main routes exist, and the price difference between them is huge:
 
 ## Route 1: Indian Government Yatra (Most Affordable)
 
-The **Kailash Mansarovar Yatra** organized by India's Ministry of External Affairs is the cheapest official way.
+The **Kailash Mansarovar Yatra** organised by India's Ministry of External Affairs is the official government channel.
 
-**Cost:** ₹45,000 - ₹80,000 ($550-1,000)
-**Duration:** 24 days (including 10-12 days of trekking)
-**How to apply:** Applications open around March-April on mea.gov.in. ~800-1,000 spots annually, allocated by lottery.
+**Cost:** Lipulekh ~₹2.09 lakh (~$2,400); Nathu La ~₹3.31 lakh (~$3,800) (2026)
+**Duration:** ~22 days (Lipulekh), ~21 days (Nathu La); in 2026 both routes are largely motorable with only limited walking
+**How to apply:** 2026 applications opened 30 April and closed 19 May at kmy.gov.in. 1,000 spots (500 per route), allocated by lottery.
 
 **What it includes:**
 - Delhi → Pithoragarh transport
@@ -48,7 +48,7 @@ The **Kailash Mansarovar Yatra** organized by India's Ministry of External Affai
 
 ## Route 2: Nepal Route (Most Popular for International Travelers)
 
-Most foreign pilgrims enter Tibet through Nepal. You fly to Kathmandu, then either fly or drive to Lhasa, and continue overland to Kailash.
+Most foreign pilgrims enter Tibet through Lhasa. You fly to Kathmandu, then fly to Lhasa and continue overland to Kailash. (The old Kathmandu–Gyirong overland entry has been closed since 26 August 2026 after floods in Nepal and had not reopened as of end-2026.)
 
 **Cost:** ₹1,50,000 - ₹3,00,000 ($1,800-3,600)
 **Duration:** 12-15 days
@@ -93,7 +93,7 @@ This route only works if you already have a Chinese visa and can arrange a Tibet
 
 ## Cost-Saving Tips
 
-1. **Travel in May or September** — peak season (June Saga Dawa, July-August) prices rise 30-50%
+1. **Travel in May or September** — peak season (31 May Saga Dawa, July-August) prices rise 30-50%
 2. **Join a group** — solo travelers pay a premium; groups of 4-6 split guide and transport costs
 3. **Bring your own gear** — renting boots and sleeping bags in Kathmandu/Lhasa adds ₹8,000-15,000
 4. **Skip the yak if you're fit** — carrying your own pack saves ₹8,000-12,000 (but be honest about your fitness at 5,600m)

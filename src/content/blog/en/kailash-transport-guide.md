@@ -50,11 +50,11 @@ Lhasa (3,650m) is the natural staging point for most travelers heading to wester
 | Detail | Information |
 |--------|-------------|
 | Lhasa → Ali Kunsha | Daily flights, ~1.5 hours, $210–$350 (higher in peak season) |
-| Kunsha → Darchen | ~210 km, shared taxi ~2.5 hours, $22–$35/person |
+| Kunsha → Darchen | ~250 km, shared taxi 4–5 hours, $22–$35/person |
 | Total cost | $250–$420 |
-| Total time | 5–6 hours door to door |
+| Total time | 6–7 hours door to door |
 | Pros | Extremely fast; avoids long driving days |
-| Cons | **Highest-risk option** — you go from 3,650m (Lhasa) to 4,300m (Kunsha Airport) to 4,675m (Darchen) in a single day, with zero acclimatization time. AMS incidence is extremely high |
+| Cons | **Highest-risk option** — you go from 3,650m (Lhasa) to 4,300m (Kunsha Airport) to 4,600m (Darchen) in a single day, with zero acclimatization time. AMS incidence is extremely high |
 
 > **If you fly, you must budget a minimum of two full rest days in Darchen before starting the Kora**, and acetazolamide (Diamox) is strongly advised. Every season, travelers who flew directly to Ali end up in the Darchen clinic on their first night.
 
@@ -62,7 +62,9 @@ Lhasa (3,650m) is the natural staging point for most travelers heading to wester
 
 ## 2. From Kathmandu, Nepal — The Overland Route
 
-For international travelers already in South or Southeast Asia, the Kathmandu-to-Kailash overland route via the Gyirong (Kerung) border crossing is often more practical — and cheaper — than routing through mainland China. It is also one of the most spectacular overland journeys on the planet.
+> **⚠️ Notice (as of 31 Dec 2026): the Gyirong (Rasuwagadhi) border has been closed since 26 August 2026 after floods and a glacial-lake outburst in Nepal; Kodari is also closed, and the crossing had not reopened as of end-2026. This route is currently unavailable — enter Tibet via Lhasa instead and check official notices before planning.**
+
+>For international travelers already in South or Southeast Asia, the Kathmandu-to-Kailash overland route via the Gyirong (Kerung) border crossing is normally more practical — and cheaper — than routing through mainland China. It is also one of the most spectacular overland journeys on the planet.
 
 ### Route Breakdown
 
@@ -120,11 +122,11 @@ The Indian Ministry of External Affairs (MEA) organizes annual official pilgrima
 | Detail | Information |
 |--------|-------------|
 | Organizing body | MEA, executed through Kumaon Mandal Vikas Nigam (KMVN) and partner agencies |
-| Route | Delhi → Kathmandu (flight) → Gyirong border → Darchen (bus + overland), or the Nathu La (Sikkim–Yadong) route when operational |
-| Duration | Approximately 21–25 days |
-| Cost | Approximately INR 150,000–250,000 (roughly $1,800–$3,000), depending on route and accommodation class |
-| Application | Through the MEA website or KMVN portal. Requires medical fitness certificate, passport (valid 6+ months) |
-| Quota | Limited slots; apply 6+ months in advance. Allocation is typically by lottery or queue |
+| Route | Lipulekh Pass (Uttarakhand) or Nathu La (Sikkim) — the two official MEA routes in 2026 |
+| Duration | 2026: ~22 days (Lipulekh), ~21 days (Nathu La) |
+| Cost | 2026: ~INR 2.09 lakh (Lipulekh), ~INR 3.31 lakh (Nathu La) |
+| Application | Through kmy.gov.in (2026 window: 30 April – 19 May). Requires medical fitness certificate, passport (valid 6+ months) |
+| Quota | 1,000 pilgrims in 2026 (500 per route, 20 batches of 50). Allocation by lottery |
 
 > **Indian citizens cannot travel independently to Mount Kailash.** Travel must be arranged through an official government pilgrimage group or an approved Tibetan travel agency. Check the MEA website (mea.gov.in) for 2026 policy announcements and application deadlines.
 
@@ -190,7 +192,7 @@ This is the single most important section for foreign nationals. Do not underest
 ### Seasonal Factors
 
 - **Peak season (July–August, early October)**: Vehicle hire prices surge 30–50%. Book transport and accommodation 2–4 weeks ahead.
-- **Saga Dawa Festival (mid-June 2026)**: Darchen and the Kora trail see enormous crowds. Lodging is severely constrained. Book everything well in advance or avoid this window.
+- **Saga Dawa Festival (31 May 2026)**: Darchen and the Kora trail see enormous crowds. Lodging is severely constrained. Book everything well in advance or avoid this window.
 - **Off-season (May, late September, October)**: Better availability, lower prices, and — in late September to October — the clearest skies and most beautiful light of the year.
 - **Winter closure**: The Kora trail is officially closed from November through March. Snow can render the Drolma La pass impassable.
 

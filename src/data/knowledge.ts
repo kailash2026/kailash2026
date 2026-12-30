@@ -32,7 +32,7 @@ export const ROUTE_SEGMENTS: RouteSegment[] = [
     supply: ['酥油茶','热水','泡面'], lodging: '无住宿', services: '临时板房' },
   { id: 5, name: '马头明王石茶馆', nameEn: 'Hayagriva Rock Teahouse', altitude: 5000, distanceFromPrev: '+2.3km', type: 'teahouse',
     supply: ['酥油茶','奶茶','热水','泡面','饼干','能量棒'], lodging: '无住宿', services: '中型茶馆' },
-  { id: 6, name: '止热寺 / 哲日普寺', nameEn: 'Drirapuk Gompa', altitude: 5200, distanceFromPrev: '+4.2km（D1住宿点）', type: 'camp',
+  { id: 6, name: '止热寺 / 哲日普寺', nameEn: 'Drirapuk Gompa', altitude: 5080, distanceFromPrev: '+4.2km（D1住宿点）', type: 'camp',
     supply: ['酥油茶','奶茶','藏面','蛋炒饭','泡面','饼干','巧克力','牛肉干','矿泉水','饮料','零食','简单药品','氧气瓶'],
     lodging: '多人间（5–10人）、毛毯/被子，建议自备-10℃睡袋', services: '大型补给站：餐厅+住宿+商店' },
   { id: 7, name: '卓玛拉山口', nameEn: 'Drolma La Pass', altitude: 5630, distanceFromPrev: '+5.8km（最高点）', type: 'peak',
@@ -56,14 +56,14 @@ export const ROUTE_SEGMENTS: RouteSegment[] = [
 export const ROUTE_PLANS = [
   { name: '三天转山（标准）', distance: '52公里', duration: '3天2夜', difficulty: '中等',
     days: [
-      { day: '第一天', route: '塔尔钦 → 止热寺', distance: '22公里', altitude: '4600m → 5200m', duration: '6-8小时' },
-      { day: '第二天', route: '止热寺 → 尊最普寺（翻卓玛拉垭口5630m）', distance: '18公里', altitude: '5200m → 5630m → 4800m', duration: '8-10小时' },
-      { day: '第三天', route: '尊最普寺 → 塔尔钦', distance: '12公里', altitude: '4800m → 4600m', duration: '3-4小时' }
+      { day: '第一天', route: '塔尔钦 → 止热寺', distance: '22公里', altitude: '4600m → 5080m', duration: '6-8小时' },
+      { day: '第二天', route: '止热寺 → 仲哲普寺（翻卓玛拉垭口5630m）', distance: '18公里', altitude: '5080m → 5630m → 4800m', duration: '8-10小时' },
+      { day: '第三天', route: '仲哲普寺 → 塔尔钦', distance: '12公里', altitude: '4800m → 4600m', duration: '3-4小时' }
     ] },
   { name: '两天转山（挑战）', distance: '52公里', duration: '2天1夜', difficulty: '困难',
     days: [
-      { day: '第一天', route: '塔尔钦 → 止热寺', distance: '22公里', altitude: '4600m → 5200m', duration: '6-8小时' },
-      { day: '第二天', route: '止热寺 → 卓玛拉垭口 → 塔尔钦', distance: '30公里', altitude: '5200m → 5630m → 4600m', duration: '10-14小时' }
+      { day: '第一天', route: '塔尔钦 → 止热寺', distance: '22公里', altitude: '4600m → 5080m', duration: '6-8小时' },
+      { day: '第二天', route: '止热寺 → 卓玛拉垭口 → 塔尔钦', distance: '30公里', altitude: '5080m → 5630m → 4600m', duration: '10-14小时' }
     ],
     warning: '第二天需行走30公里且翻越5630米垭口，不建议初次转山者选择。' },
   { name: '一天转山（极限）', distance: '52-56公里', duration: '1天（12-22小时）', difficulty: '极限',
@@ -72,13 +72,13 @@ export const ROUTE_PLANS = [
 
 // ---- 2. 最佳季节与各月天气（来源：src/content/blog/zh/kailash-best-season-2026.md + src/pages/guide.astro monthlyDetail） ----
 export const SEASON = {
-  overall: '4月-10月可转山；最佳窗口为 5月中旬-6月中旬 与 9月全月；7-8月为雨季，11月-次年3月冬季封闭。',
+  overall: '常年约5月-10月可转山（2026年转山道暂定4月25日开放、10月20日因暴雪提前闭园）；最佳窗口为 5月中旬-6月中旬 与 9月全月；7-8月为雨季，11月-次年3月冬季封闭。',
   peak: '5月-6月、9月-10月',
   avoid: '避开7-8月雨季，冬季（11月-3月）大雪封山',
   monthly: [
     { month: '4月', temp: '-5°C ~ 10°C', weather: '残雪未消，早晚严寒', pro: '游客稀少，价格较低，雪山景色壮丽', con: '垭口积雪可能未融化，需备冰爪' },
     { month: '5月', temp: '-2°C ~ 13°C', weather: '回暖明显，白天舒适，天气稳定，能见度极佳', pro: '全年最佳转山窗口之一', con: '早晚温差大，5月下旬游客开始增多' },
-    { month: '6月', temp: '2°C ~ 16°C', weather: '日照充足（白昼超14小时），偶有阵雨', pro: '萨嘎达瓦节（藏历四月十五）通常在6月，转山功德翻倍', con: '节日期间人山人海，住宿涨价30%-50%' },
+    { month: '6月', temp: '2°C ~ 16°C', weather: '日照充足（白昼超14小时），偶有阵雨', pro: '天气稳定，适合转山；2026年萨嘎达瓦节在5月31日', con: '节日期间人山人海，住宿涨价30%-50%' },
     { month: '7月', temp: '5°C ~ 18°C', weather: '雨季高峰，午后多雷阵雨', pro: '气温全年最舒适，草原绿意盎然；印度官方朝圣团集中此时', con: '路面泥泞湿滑，偶有塌方；云雾可能遮住神山' },
     { month: '8月', temp: '6°C ~ 19°C', weather: '雨季尾声，湿度较大', pro: '植被最茂盛，看到野生动物概率最高', con: '云雾较多，神山可能被遮挡' },
     { month: '9月', temp: '0°C ~ 14°C', weather: '秋高气爽，天空澄澈，雨季彻底结束', pro: '全年最好的转山月份之一', con: '夜晚温度骤降，月末可能偶有早雪' },
@@ -90,7 +90,7 @@ export const SEASON = {
 
 // ---- 3. 高原反应分级与处置（来源：src/content/blog/zh/kailash-altitude-sickness.md + src/pages/guide.astro） ----
 export const AMS = {
-  overview: '冈仁波齐转山最高点卓玛拉山口约5630m（部分页面写5630m），平均徒步海拔超4700m，空气含氧量约为海平面55%。AMS本质是脑部轻度水肿。',
+  overview: '冈仁波齐转山最高点卓玛拉山口约5630m，平均徒步海拔超4700m，空气含氧量约为海平面55%。AMS是身体对缺氧的适应不良；若发展为脑水肿（HACE）或肺水肿（HAPE）可致命。',
   // 路易斯湖 AMS 评分分级
   levels: [
     { level: '轻微', symptoms: '轻度头痛（弯腰时加重）、乏力、食欲下降', severity: '不影响基本活动', action: '原地休息1天，不继续上升，多喝水，可服布洛芬' },
@@ -128,7 +128,7 @@ export const AMS = {
     { drug: '地塞米松', usage: '严重AMS/HACE急救：8mg首剂，之后每6小时4mg', note: '仅急救用，不可用于预防，不能替代下降；处方药' },
     { drug: '红景天/高原安', usage: '按说明提前1周-2周服用', note: '研究证据有限，不能替代梯度适应和乙酰唑胺' }
   ],
-  acclimatize: '在3000米以上，每天睡眠海拔提升不超过300-500米；到达塔钦（约4675m）后至少休息一整天再开始转山。',
+  acclimatize: '在3000米以上，每天睡眠海拔提升不超过300-500米；到达塔钦（约4600m）后至少休息一整天再开始转山。',
   hydration: '每天饮水3-4升；少食多餐、以碳水为主；避免酒精、安眠药、大餐。',
   spo2: [
     { range: '90%以上', eval: '良好', action: '正常活动' },
@@ -163,7 +163,7 @@ export const PERMITS = {
     steps: '① 中国旅游签证(L签，申请表不要写西藏/阿里)；② 旅行社代办进藏函（提前30-60天，7-14个工作日）；③ 到拉萨后由旅行社代办阿里地区许可证（1-2个工作日）；④ 记者/研究者/外交官等可能还需外事办(FAO)许可',
     note: '外籍人士不得在西藏自由行，必须跟持证旅行社的团。2026马年建议提前60天启动。'
   },
-  indian: '印度公民经印度外交部(MEA)官方朝圣团办理：Lipulekh线（经北阿坎德邦，传统线路）或 Nathu La线（锡金，较短）。需在MEA开放申请时报名（通常2-3月），经指定医院体检；年龄18-70岁，心脏/呼吸/严重糖尿病史不合格。申请到出发约2-4个月。',
+  indian: '印度公民经印度外交部(MEA)官方朝圣团办理：Lipulekh线（经北阿坎德邦，传统线路）或 Nathu La线（锡金，较短）。需在MEA开放申请时报名（2026年4月30日开放报名，5月19日截止；6-8月出行），经指定医院体检；年龄18-70岁，心脏/呼吸/严重糖尿病史不合格。申请到出发约2-4个月。',
   horseYear2026: '2026火马年朝圣人数预计为常年3-5倍，各类证件处理都会变慢，建议：国内提前3周、外籍提前60天、港澳台提前45天启动。',
   source: 'pages/guide.astro (permits/permitSteps); pages/faq.astro; blog/en/kailash-visa-permit-guide.md'
 };
@@ -209,7 +209,7 @@ export const FAQS = [
   { category: '装备准备', q: '登山杖需要自带吗？', a: '建议自带，选择双杖可大大节省体力。如不方便携带，我们也提供租借服务（¥50/全程）。' },
   { category: '装备准备', q: '穿什么衣服合适？', a: '采用三层穿衣法：内层排汗（速干衣）、中层保暖（抓绒/羽绒）、外层防风防水（冲锋衣）。颜色建议鲜艳，拍照好看且便于识别。' },
   { category: '转山过程', q: '转山一定要走三天吗？', a: '标准行程是3天2夜。体力好的朝圣者可选2天完成（第一天到止热寺，第二天翻垭口后直接回塔尔钦）。也可雇佣背夫或马匹协助。初次朝圣者建议按3天标准行程，给身体充分适应时间。' },
-  { category: '转山过程', q: '途中住宿条件如何？', a: '塔尔钦有酒店标间；止热寺和尊最普寺是板房或帐篷通铺，条件简陋但干净，有被子提供。建议对住宿条件有合理预期——转山不是度假，而是朝圣。' },
+  { category: '转山过程', q: '途中住宿条件如何？', a: '塔尔钦有酒店标间；止热寺和仲哲普寺是板房或帐篷通铺，条件简陋但干净，有被子提供。建议对住宿条件有合理预期——转山不是度假，而是朝圣。' },
   { category: '转山过程', q: '途中吃什么？', a: '塔尔钦有餐厅；转山途中检查站有简单补给（泡面、饼干、开水）。建议自备高能量零食。团队提供早晚餐。高原上食欲会下降，建议少食多餐。' },
   { category: '转山过程', q: '手机有信号吗？', a: '塔尔钦、止热寺有4G信号；翻垭口途中信号不稳定；部分路段无信号。建议提前告知家人行程。' },
   { category: '证件手续', q: '需要什么证件？', a: '中国大陆公民：身份证 + 边防证（注明阿里地区）；港澳台同胞：回乡证/台胞证 + 边防证；外籍人士：护照 + 进藏函（需提前通过旅行社办理）。' },

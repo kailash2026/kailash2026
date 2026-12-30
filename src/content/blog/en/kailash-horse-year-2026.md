@@ -117,12 +117,12 @@ Acclimatization is non-negotiable. Plan at least three days in Lhasa (3,650 mete
 |---|---|---|
 | Mid-April 2026 | Trail officially opens | Residual snow and ice; crampons essential |
 | Late May 2026 | First major Indian pilgrimage wave | Darchen begins to fill significantly |
-| Mid-June 2026 | Saga Dawa Duchen | Single busiest day of the year; crowds 10x normal |
+| 31 May 2026 | Saga Dawa Duchen | Single busiest day of the year; crowds 10x normal |
 | July–August 2026 | Monsoon season / domestic peak | Highest precipitation; muddy trail sections |
 | Early September–mid-October 2026 | **Optimal window** | Dry trail, stable weather, golden light; strongly recommended |
 | Late October 2026 | Trail closes | Snow returns; passes become impassable |
 
-**A note on Saga Dawa**: The fifteenth day of the fourth Tibetan month — Saga Dawa Duchen — marks the Buddha's birth, enlightenment, and parinirvana. In 2026, this falls in approximately mid-June (confirm the exact date closer to the season). On this day, the kora reaches its maximum density. The Drolma La pass becomes a slow-moving river of pilgrims. If you seek solitude or contemplation, avoid this date entirely. If you seek the raw, electrifying heart of collective devotion, there is nothing else like it — but accept the trade-offs in safety, comfort, and pace.
+**A note on Saga Dawa**: The fifteenth day of the fourth Tibetan month — Saga Dawa Duchen — marks the Buddha's birth, enlightenment, and parinirvana. In 2026, this falls on 31 May 2026. On this day, the kora reaches its maximum density. The Drolma La pass becomes a slow-moving river of pilgrims. If you seek solitude or contemplation, avoid this date entirely. If you seek the raw, electrifying heart of collective devotion, there is nothing else like it — but accept the trade-offs in safety, comfort, and pace.
 
 ---
 

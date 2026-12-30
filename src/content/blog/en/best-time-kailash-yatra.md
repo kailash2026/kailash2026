@@ -83,7 +83,7 @@ Photographers seeking snow-capped peaks against blue skies. Pilgrims wanting goo
 
 ## June: Saga Dawa and the Horse Year Convergence
 
-June 2026 will be unlike any June in recent memory. The **Saga Dawa Festival** — the most important Buddhist festival in Tibet, commemorating the birth, enlightenment, and parinirvana of the Buddha — falls on the 15th day of the fourth Tibetan lunar month, which in 2026 corresponds to approximately **June 13**. During Saga Dawa, the merit of virtuous actions is multiplied many times over. Combine this with the Horse Year multiplier, and June 2026 becomes the single most spiritually charged month for the Kailash pilgrimage.
+June 2026 will be unlike any June in recent memory. The **Saga Dawa Festival** — the most important Buddhist festival in Tibet, commemorating the birth, enlightenment, and parinirvana of the Buddha — falls on the 15th day of the fourth Tibetan lunar month, which in 2026 corresponds to **31 May 2026**. During Saga Dawa, the merit of virtuous actions is multiplied many times over. Combine this with the Horse Year multiplier, and June 2026 becomes the single most spiritually charged month for the Kailash pilgrimage.
 
 ### Weather
 Temperatures are comfortable by Tibetan standards: 2°C to 16°C during the day, -8°C to 2°C at night. The monsoon has not yet arrived, so rainfall is still low. The sky is generally clear, though afternoon clouds build in the second half of the month. Wind is moderate.
@@ -217,9 +217,9 @@ The Horse Year may prompt authorities to keep the trail open slightly later than
 
 | Festival | Approximate Date (2026) | Significance | Impact on Crowds |
 |---|---|---|---|
-| Saga Dawa | ~June 13 | Buddha's birth, enlightenment, and parinirvana | Extreme — the busiest day of the year |
+| Saga Dawa | 31 May 2026 | Buddha's birth, enlightenment, and parinirvana | Extreme — the busiest day of the year |
 | Tarboche Flagpole Ceremony | Saga Dawa full moon day | Annual replacement of the sacred flagpole | Thousands gather at Tarboche |
-| Losar (Tibetan New Year) | ~February 17 | Tibetan New Year | Trail closed; celebrated in Lhasa |
+| Losar (Tibetan New Year) | 18 February 2026 | Tibetan New Year | Trail closed; celebrated in Lhasa |
 | Chinese National Day | October 1-7 | National holiday week | Brief domestic tourist spike in Darchen |
 
 ---

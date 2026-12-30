@@ -10,7 +10,7 @@ image: "/images/kailash-golden.webp"
 
 ## 耆那教的圣地
 
-在耆那教传统中，冈仁波齐被称为**阿什塔帕达**（Asthapada，意为"八重天"），是**第一位祖师勒舍婆那塔**（Rishabhanatha / 阿丁陀）获得**解脱**（Moksha / Nirvana）的地方。
+在耆那教传统中，冈仁波齐被称为**阿什塔帕达**（Asthapada，梵语意为“八足/八步”），是**第一位祖师勒舍婆那塔**（Rishabhanatha / 阿丁陀）获得**解脱**（Moksha / Nirvana）的地方。
 
 ## 二十四祖师
 

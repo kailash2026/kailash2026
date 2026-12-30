@@ -1,6 +1,6 @@
 ---
 title: "Outer and Inner Kora: Two Circuits"
-description: "Mount Kailash pilgrimage has two circuits: the outer kora (52 km) and the inner kora (20 km), each with different difficulty and meaning."
+description: "Mount Kailash pilgrimage has two circuits: the outer kora (52 km) and the inner kora (30-34 km), each with different difficulty and meaning."
 category: "pilgrimage"
 categoryZh: "朝圣实践"
 lang: "en"
@@ -10,7 +10,7 @@ image: "/images/kailash-golden.webp"
 
 ## Outer Kora
 
-The **outer kora** (Tibetan: **Chokhor**) is the main pilgrimage circuit, approximately **52 km** in length, with the highest point at **Dolma La Pass** (5,630 m / 18,471 ft).
+The **outer kora** (Tibetan: **Chikor**, from *phyi skor*) is the main pilgrimage circuit, approximately **52 km** in length, with the highest point at **Dolma La Pass** (5,630 m / 18,471 ft).
 
 ### Route Features
 - Complete circumambulation of Mount Kailash
@@ -25,7 +25,7 @@ The **outer kora** (Tibetan: **Chokhor**) is the main pilgrimage circuit, approx
 
 ## Inner Kora
 
-The **inner kora** (Tibetan: **Nangkhor**) is a shorter but more difficult route of ~**20 km**, crossing higher, steeper terrain.
+The **inner kora** (Tibetan: **Nangkhor**, from *nang skor*) is a more difficult route of about **30-34 km** around Nandi Parvat, with a high point of roughly 5,800-5,860 m. It requires a separate special permit, is generally closed to ordinary and foreign visitors, and must be done with a guide.
 
 ### Route Features
 - Closer to the mountain base

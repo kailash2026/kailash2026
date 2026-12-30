@@ -1,6 +1,6 @@
 ---
 title: "Milarepa"
-description: "Milarepa (1040-1123) was Tibetan Buddhism's most celebrated yogi and poet, who spent years practicing meditation at Mount Kailash and is the most significant figure in the Kora tradition."
+description: "Milarepa (1052-1135) was Tibetan Buddhism's most celebrated yogi and poet, who spent years practicing meditation at Mount Kailash and is the most significant figure in the Kora tradition."
 category: "figures"
 categoryZh: "人物"
 lang: "en"
@@ -10,7 +10,7 @@ image: "/images/kailash-golden.webp"
 
 ## Life of Milarepa
 
-Milarepa (**1040–1123 CE**), born as Thopaga, is the most revered yogi and poet in the history of Tibetan Buddhism, particularly within the Kagyu school. His life story is one of the most dramatic spiritual transformation narratives in world religion. In his youth, he was driven by vengeance to learn black magic and killed many people, including relatives, through sorcery. Consumed by remorse, he sought out the great master **Marpa Lotsawa** (the Translator) and underwent an extraordinarily harsh apprenticeship. Marpa made Milarepa build and demolish tower after tower with his bare hands — a famous spiritual discipline designed to purify his accumulated negative karma.
+Milarepa (**1052–1135 CE**), born as Thopaga, is the most revered yogi and poet in the history of Tibetan Buddhism, particularly within the Kagyu school. His life story is one of the most dramatic spiritual transformation narratives in world religion. In his youth, he was driven by vengeance to learn black magic and killed many people, including relatives, through sorcery. Consumed by remorse, he sought out the great master **Marpa Lotsawa** (the Translator) and underwent an extraordinarily harsh apprenticeship. Marpa made Milarepa build and demolish tower after tower with his bare hands — a famous spiritual discipline designed to purify his accumulated negative karma.
 
 After receiving the full transmission of the teachings, Milarepa retreated to the wilderness. He spent decades in isolated caves throughout the Tibetan plateau, wearing only a thin cotton cloth even in the bitter Himalayan winter (hence his name: *Mila*, "cotton-clad," and *Repa*, "one who wears cotton"). Surviving almost entirely on wild nettles, his skin is said to have turned green. Through single-minded meditation, he achieved profound realization in a single lifetime — a feat normally said to require countless lives of practice.
 
@@ -22,13 +22,13 @@ During his time at Kailash, Milarepa composed some of his most celebrated spirit
 
 ## The Great Contest: Milarepa vs. Naro Bonchung
 
-The single most legendary event at Mount Kailash is the **duel between Milarepa and Naro Bonchung**, a powerful Bonpo priest who claimed possession of the mountain for the indigenous Bön religion. The contest is narrated extensively in Milarepa's biography, the *Mila Khabum* (The Hundred Thousand Songs of Milarepa).
+The single most legendary event at Mount Kailash is the **duel between Milarepa and Naro Bonchung**, a powerful Bonpo priest who claimed possession of the mountain for the indigenous Bön religion. The story is told in the 15th-century *Life of Milarepa* (chapter 11) and *The Hundred Thousand Songs of Milarepa* (chapter 22), both compiled by Tsangnyön Heruka — religious literature written some 400 years after the events.
 
 According to the legend, the two engaged in a series of magical competitions to determine who had the true right to reside at and bless Kailash:
 
 - **The water race**: Both were to race divine waters downstream. Naro Bonchung cast his into a river, but Milarepa, through spiritual power, caused his water to flow upstream.
 - **The mountain race**: On the day of the Buddha's great festival, Naro Bonchung mounted his ritual drum and flew toward the summit of Kailash at dawn. Milarepa remained calmly meditating. When his disciples grew anxious, he waited until just the right moment, then snapped his fingers and instantly appeared at the summit, arriving before Naro Bonchung, who, startled by Milarepa's sudden presence, fell from his drum.
-- **The final settlement**: In some versions of the story, rather than claiming total victory, Milarepa compassionately offered Naro Bonchung a different mountain — **Mount Tise** (also called Bonri), nearby — where the Bön tradition could continue to thrive. Milarepa then claimed Kailash as a Buddhist sacred site.
+- **The final settlement**: In some versions of the story, rather than claiming total victory, Milarepa compassionately offered Naro Bonchung a different mountain — **Mount Tise**, nearby (Bonri is a separate nearby peak also associated with the Bön tradition) — where the Bön tradition could continue to thrive. Milarepa then claimed Kailash as a Buddhist sacred site.
 
 This contest is understood symbolically as representing the historical transition of Tibet from the indigenous Bön religion to Buddhism during the second diffusion (around the 11th-12th centuries). Despite the competitive framing of the legend, modern interpreters see it as an allegory for cultural and spiritual synthesis rather than outright conquest.
 

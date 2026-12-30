@@ -72,29 +72,29 @@ The Lipulekh route is the traditional overland pilgrimage path and remains the p
 
 **How It Works:**
 
-1. **Apply through MEA**: The MEA opens applications annually, typically in February or March. Applications are submitted online via the official Kailash Mansarovar Yatra portal. Seats are limited and allocated through a computerized draw.
+1. **Apply through MEA**: The MEA opens applications annually; in 2026 the window ran from 30 April to 19 May, with applications submitted online at kmy.gov.in. Seats are limited and allocated through a computerized draw.
 2. **Medical screening**: All selected applicants must undergo a medical examination at designated centers (Delhi, Dehradun, and others). The minimum age is 18, and the maximum is 70. Any history of cardiac, respiratory, or severe diabetic conditions is disqualifying.
 3. **MEA handles all documentation**: The MEA liaises with Chinese authorities to obtain the group visa and TTB permit. Individual pilgrims do not need to interact with the Chinese embassy directly.
-4. **Travel in groups**: All pilgrims travel in batches of 50-60, accompanied by MEA liaison officers, doctors, and support staff. Independent travel via this route is not permitted.
+4. **Travel in groups**: All pilgrims travel in batches of 50, accompanied by MEA liaison officers, doctors, and support staff. Independent travel via this route is not permitted.
 
-**Processing Time**: 2-4 months from application to departure. The 2026 Horse Year draw is expected to be heavily oversubscribed. Apply the moment the portal opens.
+**Processing Time**: Around 2 months from selection to departure. In 2026 there were 1,000 slots (500 per route), allocated by lottery.
 
-**Cost**: The MEA-subsidized package ranges from approximately 1.5 to 2 lakh INR, covering transport, accommodation, meals, and permits.
+**Cost**: In 2026, Lipulekh cost about ₹2.09 lakh and Nathu La about ₹3.31 lakh, covering transport, accommodation, meals, and permits.
 
 ### Route 2: Nathu La Pass (Sikkim)
 
-The Nathu La route opened in 2015 as an alternative for pilgrims unable to secure a Lipulekh slot or preferring a shorter trek. The route is motorable up to the border, significantly reducing the physical demands of the journey.
+The Nathu La route opened in 2015 as an official MEA route — not a private tour — and is the shorter of the two. In 2026 both routes are largely motorable, with only limited walking.
 
 **How It Works:**
 
-1. **Apply through the Sikkim Tourism Department or MEA**: A separate application window handles Nathu La allocations. Priority is sometimes given to first-time applicants and senior citizens.
+1. **Apply through the MEA portal (kmy.gov.in)**: In 2026 both routes used the same window (30 April – 19 May); applicants choose Lipulekh or Nathu La.
 2. **Sikkim Inner Line Permit (ILP)**: All travelers entering Sikkim require an ILP in addition to the pilgrimage permit. This applies to all Indian citizens except those from Sikkim itself.
 3. **Chinese Group Visa**: Similar to Lipulekh, a group visa is arranged through government channels. No individual visa application is needed.
-4. **Shorter duration**: The Nathu La route typically takes 10-12 days door-to-door, compared to 22-25 days for Lipulekh.
+4. **Shorter duration**: In 2026 the Nathu La yatra takes about 21 days door-to-door, compared with about 22 days for Lipulekh. The ~10-12 days often quoted refer only to the Tibet portion.
 
-**Processing Time**: 2-3 months. The application window generally opens after the Lipulekh draw results are announced.
+**Processing Time**: Same window as Lipulekh; selection by lottery.
 
-**Cost**: 1.5-2 lakh INR, similar to Lipulekh.
+**Cost**: About ₹3.31 lakh in 2026 (higher than Lipulekh's ~₹2.09 lakh).
 
 ### Private Pilgrimage for Indian Citizens
 
@@ -179,7 +179,7 @@ The Fire Horse Year of 2026 is expected to draw 3-5 times the normal number of p
 | If you are... | Start paperwork by... |
 |---|---|
 | Chinese Mainland | 3 weeks before travel |
-| Indian (MEA Yatra) | Apply the day the portal opens (likely February) |
+| Indian (MEA Yatra) | 2026 window: 30 April – 19 May at kmy.gov.in |
 | Foreign National | 60 days before intended travel date |
 | Hong Kong / Macau / Taiwan | 45 days before intended travel date |
 

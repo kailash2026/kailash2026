@@ -140,7 +140,7 @@ Foreign visitors must obtain a **Tibet Travel Permit** (also called TTB permit) 
 
 ### From Kathmandu, Nepal (~1,000 km including border)
 
-- **Overland**: 7-10 days via the Gyirong border crossing. A spectacular but demanding route through the northern Himalayas. Requires a Chinese visa and Tibet Travel Permit arranged in advance.
+- **Overland**: 7-10 days via the Gyirong border crossing (⚠️ closed since 26 August 2026 after floods in Nepal — not reopened as of end-2026; enter via Lhasa instead). A spectacular but demanding route through the northern Himalayas. Requires a Chinese visa and Tibet Travel Permit arranged in advance.
 - **Fly + drive**: Fly Kathmandu to Lhasa, then follow the Lhasa-Darchen route described above.
 
 ## Accommodation

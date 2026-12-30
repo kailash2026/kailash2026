@@ -30,9 +30,9 @@ Cumulative system: 1 kora cleanses one lifetime's sins; 10 koras escape hell for
 
 ## IV. Milarepa & the Horse Year `Tibetan Buddhism`
 
-Tradition holds Kagyu master **Milarepa** (1040-1123) defeated the Bönpo Naro Bonchung in a magical contest at Kailash. Naro rode a sheepskin drum; Milarepa rode the first ray of sunlight.
+Tradition holds Kagyu master **Milarepa** (1052-1135) defeated the Bönpo Naro Bonchung in a magical contest at Kailash. Naro rode a sheepskin drum; Milarepa rode the first ray of sunlight.
 
-⚠️ **This story does NOT appear in Tsangnyön Heruka's original "Life of Milarepa."** It is a later Buddhist literary adaptation. Bön scholars have raised reasonable doubts. As a cultural phenomenon reflecting Buddhist-Bön competition, it has scholarly value — but should not be stated as historical fact.
+⚠️ **This story is told in the 15th-century *Life of Milarepa* (chapter 11) and *The Hundred Thousand Songs of Milarepa* (chapter 22), both compiled by Tsangnyön Heruka (1452-1507)** — roughly 400 years after Milarepa's death. It is religious literature, not a contemporary historical record. Bön scholars have raised reasonable doubts. As a cultural phenomenon reflecting Buddhist-Bön competition, it has scholarly value — but should not be stated as historical fact.
 
 ## V. Modern Horse Years `Tibetan Buddhism`
 
@@ -52,7 +52,7 @@ The 15th day of the 4th Tibetan month marks Buddha's birth, enlightenment, and p
 ## VII. Kora Practice
 
 - **Outer Kora**: ~52 km, 3 days, Drolma La Pass at 5,630m
-- **Inner Kora**: ~20 km
+- **Inner Kora**: ~30-34 km, highest point ~5,800-5,860m (requires a separate special permit; generally closed to ordinary visitors)
 - **Direction:** Clockwise (Buddhist/Hindu); Counter-clockwise (Bön)
 
 ---

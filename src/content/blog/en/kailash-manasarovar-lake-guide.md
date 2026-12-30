@@ -60,7 +60,7 @@ Most tours follow one of two patterns:
 - **Before the kora**: arrive from the Hor / Barga direction, stay a night or half a day at Manasarovar to acclimatize, then continue to Darchen to prepare for the kora.
 - **After the kora**: return to Darchen, then spend time at Manasarovar and the hot springs to recover.
 
-**Allow at least half a day to a night at the lake.** At 4,590 m it is close to Darchen's 4,675 m, so spending the night there also helps your acclimatization.
+**Allow at least half a day to a night at the lake.** At 4,590 m it is close to Darchen's 4,600 m, so spending the night there also helps your acclimatization.
 
 ---
 

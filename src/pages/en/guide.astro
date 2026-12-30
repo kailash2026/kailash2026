@@ -183,7 +183,7 @@ const transportOptions = [
   },
   {
     mode: 'Alternative: Kathmandu Route',
-    details: 'Fly from Kathmandu to Lhasa, or take the overland route via the Kerung / Rasuwagadhi border crossing. The overland route from Kathmandu crosses the Himalayas and offers spectacular views. Requires Chinese visa and Tibet permits arranged in advance from Kathmandu.',
+    details: 'Fly from Kathmandu to Lhasa, or take the overland route via the Kerung / Rasuwagadhi border crossing. The overland route from Kathmandu crosses the Himalayas and offers spectacular views. Requires Chinese visa and Tibet permits arranged in advance from Kathmandu. Note: the Kerung/Rasuwagadhi land border has been closed since 26 August 2026 after floods in Nepal and had not reopened as of December 2026 — enter via Lhasa instead.',
     duration: 'Flight ~1.5 hours; overland ~7-10 days including permits.',
   },
   {
@@ -202,7 +202,7 @@ const costBreakdown = [
   { category: 'Accommodation (Darchen, per night)', range: '$30-$80', note: 'Hotels cost more; guesthouses cost less. Monastery stays are often donation-based.' },
   { category: 'Kora Guesthouses (per night)', range: '$8-$15', note: 'Very basic dormitory accommodation inside the kora route at Dira-puk and Zutrul-puk.' },
   { category: 'Meals (per day)', range: '$15-$35', note: 'Simple Tibetan, Nepali, and Chinese food. Prices increase with remoteness of location.' },
-  { category: 'Porter / Yak Hire (for kora)', range: '$80-$150', note: 'Per porter/yak for the full 3-day kora. Price negotiable in Darchen. Book through your operator.' },
+  { category: 'Porter / Yak Hire (for kora)', range: 'Porter $110-$210 / horse $330-$700', note: 'Per person for the full 3-day kora: porter ~800-1,500 RMB, horse/mule ~2,400-5,000 RMB. Price negotiable in Darchen. Book through your operator.' },
   { category: 'Travel Insurance', range: '$100-$300', note: 'Must include high-altitude trekking coverage (up to 6,000m) and emergency evacuation. Essential — do not skip.' },
   { category: 'Miscellaneous & Buffer', range: '$200-$500', note: 'Tips, souvenirs, extra snacks, unforeseen expenses. Carry cash; ATMs are unreliable in western Tibet.' },
 ];
@@ -476,7 +476,7 @@ const transportRoutesDetailed = [
       },
       {
         route: 'Delhi → Kathmandu → Kerung (Overland)',
-        steps: 'Fly Delhi to Kathmandu. Overland drive from Kathmandu to the Kerung/Rasuwagadhi border crossing (6-8 hrs). Cross into Tibet. Continue overland across the Tibetan Plateau via Tingri, Saga, and Zhongba to Darchen. This route includes spectacular Himalayan crossing views.',
+        steps: '⚠️ Closed since 26 Aug 2026 — not currently available. Fly Delhi to Kathmandu. Overland drive from Kathmandu to the Kerung/Rasuwagadhi border crossing (6-8 hrs). Cross into Tibet. Continue overland across the Tibetan Plateau via Tingri, Saga, and Zhongba to Darchen. This route includes spectacular Himalayan crossing views.',
         duration: '10-14 days total from Delhi to Kailash',
         costUSD: '$2,500-$3,500',
         costRMB: '¥17,500-¥24,500',
@@ -506,11 +506,11 @@ const transportRoutesDetailed = [
       },
       {
         route: 'Kathmandu → Kerung → Darchen (Overland)',
-        steps: 'Drive Kathmandu to Rasuwagadhi/Kerung border (6-8 hrs). Cross into Tibet on foot. Meet your Tibetan guide and vehicle at the border. Drive Kerung → Tingri → Saga → Zhongba → Darchen over 4-5 days. This is the classic overland pilgrimage route used for centuries.',
+        steps: '⚠️ Closed since 26 Aug 2026 — not currently available. Drive Kathmandu to Rasuwagadhi/Kerung border (6-8 hrs). Cross into Tibet on foot. Meet your Tibetan guide and vehicle at the border. Drive Kerung → Tingri → Saga → Zhongba → Darchen over 4-5 days. This is the classic overland pilgrimage route used for centuries.',
         duration: '8-10 days Kathmandu to Darchen',
         costUSD: '$1,800-$2,800',
         costRMB: '¥12,600-¥19,600',
-        tips: 'Excellent acclimatization — gradual ascent across the plateau. The Gyirong/Kerung border is the only crossing open to foreigners. Permits must be arranged 3-4 weeks in advance through Kathmandu agents. The drive through the Tibetan Plateau is a highlight in itself.',
+        tips: 'Excellent acclimatization — gradual ascent across the plateau. The Gyirong/Kerung border was the main overland crossing for foreigners until it closed on 26 August 2026 after floods in Nepal; it had not reopened as of December 2026. Permits must be arranged 3-4 weeks in advance through Kathmandu agents. The drive through the Tibetan Plateau is a highlight in itself.',
       },
     ],
   },
@@ -585,7 +585,7 @@ const costBreakdownDetailed = [
       { item: 'Hotels in Lhasa (2 nights acclimatization)', usd: '$100-$200', rmb: '¥700-¥1,400' },
       { item: 'Meals (14 days total)', usd: '$280-$490', rmb: '¥1,960-¥3,430' },
       { item: 'Travel insurance (high-altitude + evacuation)', usd: '$120-$300', rmb: '¥840-¥2,100' },
-      { item: 'Porter/yak hire for kora', usd: '$80-$150', rmb: '¥560-¥1,050' },
+      { item: 'Porter hire for kora', usd: '$110-$210', rmb: '¥800-¥1,500' },
       { item: 'Miscellaneous, tips, souvenirs, buffer', usd: '$300-$500', rmb: '¥2,100-¥3,500' },
     ],
     totalUSD: '$3,810 - $6,420',
@@ -593,7 +593,7 @@ const costBreakdownDetailed = [
     duration: '14-16 days',
   },
   {
-    departure: 'From Kathmandu, Nepal (Overland via Kerung)',
+    departure: 'From Kathmandu, Nepal (Overland via Kerung — closed since 26 Aug 2026)',
     icon: '🇳🇵',
     items: [
       { item: 'Chinese Tourist Visa (processed in Kathmandu)', usd: '$100-$160', rmb: '¥700-¥1,120' },
@@ -604,7 +604,7 @@ const costBreakdownDetailed = [
       { item: 'Hotels in Kathmandu (2-3 nights transit)', usd: '$80-$200', rmb: '¥560-¥1,400' },
       { item: 'Meals (16 days total)', usd: '$320-$560', rmb: '¥2,240-¥3,920' },
       { item: 'Travel insurance (high-altitude + evacuation)', usd: '$120-$300', rmb: '¥840-¥2,100' },
-      { item: 'Porter/yak hire for kora', usd: '$80-$150', rmb: '¥560-¥1,050' },
+      { item: 'Porter hire for kora', usd: '$110-$210', rmb: '¥800-¥1,500' },
       { item: 'Miscellaneous, tips, souvenirs, buffer', usd: '$300-$500', rmb: '¥2,100-¥3,500' },
     ],
     totalUSD: '$3,530 - $6,270',
@@ -624,7 +624,7 @@ const costBreakdownDetailed = [
       { item: 'Hotels in Lhasa (2 nights acclimatization)', usd: '$100-$200', rmb: '¥700-¥1,400' },
       { item: 'Meals (14 days)', usd: '$280-$490', rmb: '¥1,960-¥3,430' },
       { item: 'Travel insurance (high-altitude + evacuation)', usd: '$120-$300', rmb: '¥840-¥2,100' },
-      { item: 'Porter/yak hire for kora', usd: '$80-$150', rmb: '¥560-¥1,050' },
+      { item: 'Porter hire for kora', usd: '$110-$210', rmb: '¥800-¥1,500' },
       { item: 'Miscellaneous, tips, souvenirs, buffer', usd: '$300-$500', rmb: '¥2,100-¥3,500' },
     ],
     totalUSD: '$4,350 - $9,420',
@@ -701,15 +701,15 @@ const horseYearInfo = {
   crowdEstimates: {
     typicalYear: '15,000 - 25,000 pilgrims per season (May-October)',
     horseYear2026: '50,000 - 80,000+ pilgrims expected across the season',
-    peakDays: 'Saga Dawa full moon day (June 2026) may see 10,000+ pilgrims on the kora in a single day',
+    peakDays: 'Saga Dawa full moon day (31 May 2026) may see 10,000+ pilgrims on the kora in a single day',
     impact: 'Darchen and all guesthouses will operate at 3-4x normal capacity. Temporary tent camps will be established. Prices will be 30-50% higher than non-Horse-Year seasons. Bookings should be made 12+ months ahead for June.',
   },
   keyDates2026: [
-    { event: 'Kora Season Opens', date: 'Early May 2026', note: 'Snow clearance completed. First pilgrims arrive. Best for avoiding crowds while still benefiting from Horse Year merit. Cold but uncrowded.' },
-    { event: 'Saga Dawa Festival', date: 'June 2026 (Full Moon — verify exact lunar date for 2026)', note: 'The single most important day of the Horse Year. The full moon kora on Saga Dawa during a Horse Year is believed to multiply merit exponentially. Expect maximum crowds. Book accommodations 12+ months ahead if possible.' },
+    { event: 'Kora Season Opens', date: '25 April 2026 (tentative)', note: 'Opening subject to official notice from Burang County. Cold but uncrowded — best for avoiding crowds while still benefiting from Horse Year merit.' },
+    { event: 'Saga Dawa Festival', date: '31 May 2026 (15th day of the 4th Tibetan month)', note: 'The single most important day of the Horse Year. The full moon kora on Saga Dawa during a Horse Year is believed to multiply merit exponentially. Expect maximum crowds. Book accommodations 12+ months ahead if possible.' },
     { event: 'Peak Pilgrimage Period', date: 'July - August 2026', note: 'Sustained high pilgrim numbers. Warmest weather but also most crowded. Indian pilgrim groups are most numerous in these months. All services under maximum pressure.' },
     { event: 'Autumn Peak', date: 'September 2026', note: 'Second wave of peak crowds coinciding with the best weather. Many Western tour groups schedule for September. Book 6-8 months ahead. Crystal-clear skies for photography.' },
-    { event: 'Kora Season Closes', date: 'Late October 2026', note: 'Final weeks of the Horse Year season. Cold but dramatically beautiful. Last chance for Horse Year merit until 2038. Solitude seekers should target early October.' },
+    { event: 'Kora Season Closes', date: '20 October 2026', note: 'Closed early in 2026 due to heavy snow; in a normal year the kora closes around 1 November. Last chance for Horse Year merit until 2038.' },
   ],
   preparationAdvice: 'The 2026 Horse Year demands even earlier planning than usual. Tour operators, accommodation, and permits will be under unprecedented pressure. Start planning no later than January 2026 — ideally mid-2025. Expect premium pricing across all services (30-50% above normal). Consider traveling in May or October to avoid the most extreme crowds while still receiving Horse Year blessings. If attending during Saga Dawa, be prepared for massive crowds and a festival atmosphere unlike any other year.',
 };
@@ -724,10 +724,10 @@ const itineraries = [
       { day: 'Day 1', title: 'Arrive Lhasa (3,650m)', desc: 'Fly into Lhasa Gonggar Airport. Transfer to hotel. Complete rest — no exertion. Begin Diamox if prescribed. Hydrate aggressively. Short evening walk to Barkhor Square for gentle acclimatization. Overnight Lhasa hotel.' },
       { day: 'Day 2', title: 'Lhasa → Shigatse (3,840m)', desc: 'Morning drive to Shigatse (5-6 hrs, 270 km). Visit Tashilhunpo Monastery, seat of the Panchen Lama. Continue acclimatization. Overnight Shigatse hotel. Elevation gain: +190m from Lhasa.' },
       { day: 'Day 3', title: 'Shigatse → Saga (4,640m)', desc: 'Long driving day (8-9 hrs, 450 km) across the Tibetan Plateau. Cross Gyatso La Pass (5,220m). Spectacular plateau landscapes. Arrive Saga in evening. Overnight Saga guesthouse. Significant elevation jump — monitor for AMS symptoms.' },
-      { day: 'Day 4', title: 'Saga → Darchen (4,600m)', desc: 'Drive Saga to Darchen (6-7 hrs, 350 km). First views of Mount Kailash from a distance. Visit Lake Manasarovar en route. Arrive Darchen in afternoon. Prepare gear for kora. Overnight Darchen hotel.' },
-      { day: 'Day 5', title: 'Kora Day 1: Darchen → Dira-puk (5,080m)', desc: 'Start early (6-7 AM). Drive to trailhead at Yam Dwar (Tarboche). Begin kora. 6-7 hours hiking, 14 km. Gradual ascent through the Lha Chu Valley. Arrive at Dira-puk facing the magnificent north face of Kailash. Overnight Dira-puk guesthouse.' },
-      { day: 'Day 6', title: 'Kora Day 2: Dira-puk → Zutrul-puk (4,820m)', desc: 'The hardest day. Start before dawn (4-5 AM). Ascend to Dolma La Pass (5,630m) — the highest point of the kora. Steep, rocky ascent. Pass the sacred Dolma La, marked by prayer flags and offerings. Steep descent past Lake Gauri Kund. Continue to Zutrul-puk. 8-10 hours, 22 km. Overnight Zutrul-puk guesthouse.' },
-      { day: 'Day 7', title: 'Kora Day 3: Zutrul-puk → Darchen → Departure', desc: 'Gentle final day. 4-5 hours, 14 km along the valley floor back to Darchen. Relatively flat trail with eastern views of Kailash. Arrive Darchen by midday. Afternoon drive begins return journey. Kora complete.' },
+      { day: 'Day 4', title: 'Saga → Darchen (4,600m)', desc: 'Drive Saga to Darchen (8-9 hrs, 490 km). First views of Mount Kailash from a distance. Visit Lake Manasarovar en route. Arrive Darchen in afternoon. Prepare gear for kora. Overnight Darchen hotel.' },
+      { day: 'Day 5', title: 'Kora Day 1: Darchen → Dira-puk (5,080m)', desc: 'Start early (6-7 AM). Drive to trailhead at Yam Dwar (Tarboche). Begin kora. 6-8 hours hiking, 22 km. Gradual ascent through the Lha Chu Valley. Arrive at Dira-puk facing the magnificent north face of Kailash. Overnight Dira-puk guesthouse.' },
+      { day: 'Day 6', title: 'Kora Day 2: Dira-puk → Zutrul-puk (4,820m)', desc: 'The hardest day. Start before dawn (4-5 AM). Ascend to Dolma La Pass (5,630m) — the highest point of the kora. Steep, rocky ascent. Pass the sacred Dolma La, marked by prayer flags and offerings. Steep descent past Lake Gauri Kund. Continue to Zutrul-puk. 8-10 hours, 18 km. Overnight Zutrul-puk guesthouse.' },
+      { day: 'Day 7', title: 'Kora Day 3: Zutrul-puk → Darchen → Departure', desc: 'Gentle final day. 3-4 hours, 12 km along the valley floor back to Darchen. Relatively flat trail with eastern views of Kailash. Arrive Darchen by midday. Afternoon drive begins return journey. Kora complete.' },
     ],
     totalDays: '7 days (3 days kora + 4 days transit/acclimatization)',
     costEstimate: '$2,500 - $4,000 USD / ¥17,500 - ¥28,000 RMB',
@@ -743,10 +743,10 @@ const itineraries = [
       { day: 'Day 3', title: 'Lhasa — Potala Palace & Drepung Monastery', desc: 'Morning: Potala Palace (extensive walking and stairs — take it slow). Afternoon: Drepung Monastery, once the largest monastery in the world. Evening: Prepare for overland journey. Overnight Lhasa.' },
       { day: 'Day 4', title: 'Lhasa → Gyantse → Shigatse (3,840m)', desc: "Drive via Yamdrok Lake (one of Tibet's sacred lakes) and Karo La Pass (5,045m). Visit Gyantse Kumbum Stupa and Pelkor Chode Monastery. Arrive Shigatse in evening. 8-9 hrs driving. Overnight Shigatse." },
       { day: 'Day 5', title: 'Shigatse → Saga (4,640m)', desc: 'Morning: Tashilhunpo Monastery. Then drive across the Tibetan Plateau to Saga. Cross Gyatso La Pass. Wild, remote landscapes with few settlements. 8-9 hrs driving. Overnight Saga.' },
-      { day: 'Day 6', title: 'Saga → Lake Manasarovar → Darchen (4,600m)', desc: 'Long but rewarding driving day. Reach Lake Manasarovar (4,590m) — the highest freshwater lake in the world. Circumambulate part of the lake by vehicle. First full views of Mount Kailash. Arrive Darchen evening. Prepare for kora. 7-8 hrs driving. Overnight Darchen.' },
-      { day: 'Day 7', title: 'Kora Day 1: Darchen → Dira-puk (5,080m)', desc: 'Early start. Drive to Yam Dwar. Begin the sacred circumambulation. 14 km, 6-7 hrs. The north face of Kailash reveals itself as you approach Dira-puk — one of the most powerful moments of the pilgrimage. Overnight Dira-puk guesthouse.' },
-      { day: 'Day 8', title: 'Kora Day 2: Dira-puk → Dolma La → Zutrul-puk (4,820m)', desc: 'The most challenging and spiritually significant day. Pre-dawn start. Ascend 550m to Dolma La (5,630m). Pass the sacred pass marked by countless prayer flags. Offer prayers and offerings at the pass. Descend to Zutrul-puk. 22 km, 8-10 hrs. Overnight Zutrul-puk.' },
-      { day: 'Day 9', title: 'Kora Day 3: Zutrul-puk → Darchen (4,600m)', desc: 'Gentle final leg. 14 km, 4-5 hrs. Celebrate completion of the kora. Afternoon: rest, reflect, and explore Darchen. Optional visit to nearby monasteries. Overnight Darchen.' },
+      { day: 'Day 6', title: 'Saga → Lake Manasarovar → Darchen (4,600m)', desc: 'Long but rewarding driving day. Reach Lake Manasarovar (4,590m) — one of the highest large freshwater lakes in the world. Circumambulate part of the lake by vehicle. First full views of Mount Kailash. Arrive Darchen evening. Prepare for kora. 7-8 hrs driving. Overnight Darchen.' },
+      { day: 'Day 7', title: 'Kora Day 1: Darchen → Dira-puk (5,080m)', desc: 'Early start. Drive to Yam Dwar. Begin the sacred circumambulation. 22 km, 6-8 hrs. The north face of Kailash reveals itself as you approach Dira-puk — one of the most powerful moments of the pilgrimage. Overnight Dira-puk guesthouse.' },
+      { day: 'Day 8', title: 'Kora Day 2: Dira-puk → Dolma La → Zutrul-puk (4,820m)', desc: 'The most challenging and spiritually significant day. Pre-dawn start. Ascend 550m to Dolma La (5,630m). Pass the sacred pass marked by countless prayer flags. Offer prayers and offerings at the pass. Descend to Zutrul-puk. 18 km, 8-10 hrs. Overnight Zutrul-puk.' },
+      { day: 'Day 9', title: 'Kora Day 3: Zutrul-puk → Darchen (4,600m)', desc: 'Gentle final leg. 12 km, 3-4 hrs. Celebrate completion of the kora. Afternoon: rest, reflect, and explore Darchen. Optional visit to nearby monasteries. Overnight Darchen.' },
       { day: 'Day 10', title: 'Darchen → Return Journey Begins', desc: 'Begin the return drive toward Lhasa or continue onward travel. Many pilgrims take an extra day to revisit Lake Manasarovar for a ritual bath. Flight connections from Lhasa typically require an additional 2-3 days of driving.' },
     ],
     totalDays: '10 days (3 days kora + 7 days transit/acclimatization/culture)',
@@ -759,14 +759,14 @@ const itineraries = [
     bestFor: 'Pilgrims from South Asia and those wanting the classic overland Himalayan approach',
     days: [
       { day: 'Days 1-2', title: 'Kathmandu — Permits & Preparation', desc: "Arrive in Kathmandu. Your tour operator collects your passport for Chinese visa processing (if needed) and finalizes Tibet permits. Explore Kathmandu's UNESCO World Heritage sites: Pashupatinath, Boudhanath, Swayambhunath. Final gear checks and shopping for trekking supplies in Thamel." },
-      { day: 'Day 3', title: 'Kathmandu → Kerung Border (2,700m)', desc: 'Early morning drive from Kathmandu to Rasuwagadhi/Kerung border (6-8 hrs). Scenic drive through Nepali hills and terraced farmlands. Cross the bridge into Tibet. Meet your Tibetan guide and vehicle. Overnight Kerung town — first night in Tibet.' },
+      { day: 'Day 3', title: 'Kathmandu → Kerung Border (2,700m)', desc: '⚠️ Closed since 26 Aug 2026 after Nepal floods — check status before booking. Early morning drive from Kathmandu to Rasuwagadhi/Kerung border (6-8 hrs). Scenic drive through Nepali hills and terraced farmlands. Cross the bridge into Tibet. Meet your Tibetan guide and vehicle. Overnight Kerung town — first night in Tibet.' },
       { day: 'Day 4', title: 'Kerung → Tingri / Lhatse (4,350m)', desc: 'Cross the high Tibetan Plateau. Spectacular views of the Himalayan range including Shishapangma (8,013m). Drive across the Lalung La Pass (5,050m). Arrive in Tingri or Lhatse. Significant altitude gain — rest and hydrate. 5-6 hrs driving.' },
       { day: 'Day 5', title: 'Tingri → Saga (4,640m)', desc: 'Continue across the plateau. Remote, vast landscapes. Cross additional high passes. Arrive Saga in evening. 6-7 hrs driving. Overnight Saga.' },
       { day: 'Day 6', title: 'Saga → Lake Manasarovar → Darchen', desc: 'Reach the sacred Lake Manasarovar. Ritual bath (if weather permits) and lakeside meditation. Circumambulate lake by vehicle. Arrive Darchen evening. 7-8 hrs. Overnight Darchen.' },
       { day: 'Day 7', title: 'Darchen Acclimatization & Preparation', desc: 'Rest day in Darchen. Short acclimatization walks. Visit the Darchen monastery. Arrange porters/yaks. Final gear preparation. Early night for kora start tomorrow.' },
-      { day: 'Day 8', title: 'Kora Day 1: Darchen → Dira-puk', desc: 'Begin the sacred kora. 14 km, 6-7 hrs through the Lha Chu Valley. Arrive at Dira-puk facing the north face of Kailash in evening light — an unforgettable sight.' },
-      { day: 'Day 9', title: 'Kora Day 2: Dira-puk → Dolma La → Zutrul-puk', desc: 'Highest and hardest day. Cross Dolma La (5,630m). 22 km, 8-10 hrs. The spiritual climax of the pilgrimage. Overnight Zutrul-puk.' },
-      { day: 'Day 10', title: 'Kora Day 3: Zutrul-puk → Darchen', desc: 'Complete the kora. 14 km, 4-5 hrs. Celebration and rest. Overnight Darchen.' },
+      { day: 'Day 8', title: 'Kora Day 1: Darchen → Dira-puk', desc: 'Begin the sacred kora. 22 km, 6-8 hrs through the Lha Chu Valley. Arrive at Dira-puk facing the north face of Kailash in evening light — an unforgettable sight.' },
+      { day: 'Day 9', title: 'Kora Day 2: Dira-puk → Dolma La → Zutrul-puk', desc: 'Highest and hardest day. Cross Dolma La (5,630m). 18 km, 8-10 hrs. The spiritual climax of the pilgrimage. Overnight Zutrul-puk.' },
+      { day: 'Day 10', title: 'Kora Day 3: Zutrul-puk → Darchen', desc: 'Complete the kora. 12 km, 3-4 hrs. Celebration and rest. Overnight Darchen.' },
       { day: 'Day 11', title: 'Darchen → Saga (Return Journey Begins)', desc: 'Begin the return drive. Overnight Saga. 7-8 hrs driving.' },
       { day: 'Day 12', title: 'Saga → Kerung / Tingri', desc: 'Continue return across the plateau. 6-8 hrs driving.' },
       { day: 'Day 13', title: 'Kerung → Kathmandu', desc: 'Cross back into Nepal at the Kerung border. Drive to Kathmandu (6-8 hrs). Hot shower, good food, and celebration in Kathmandu.' },
@@ -979,7 +979,7 @@ const medicationFoodList = {
           Best Time to Visit
         </h2>
         <p class="text-lg text-gray-600 max-w-3xl mx-auto">
-          The Kailash kora season runs from May through October. Each month offers a distinct experience — from the sacred Saga Dawa festival in June to the golden solitude of October.
+          The Kailash kora season runs from May through October. Each month offers a distinct experience — from the sacred Saga Dawa festival (31 May 2026) to the golden solitude of October.
         </p>
         <div class="w-24 h-0.5 bg-kailash-gold mx-auto mt-6"></div>
       </div>

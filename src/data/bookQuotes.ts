@@ -39,7 +39,7 @@ In Hindu tradition, Kailasa is venerated as Lord Shiva's abode. This tradition t
 
 Professor Robert P. Goldman's edited English translation of the Ramayana (Princeton University Press, multi-volume series, 1984-2017) is one of the most authoritative scholarly translations in Western academia, providing important foundations for understanding the concept of "Kailasa" in epic literature.
 
-Notably, the epic's Kailasa is not a precise geographical description but a mythologized space. In early Vedic literature and epic traditions, "Kailasa" was more a symbolic concept representing the sanctity of the Himalayan range rather than specifically referring to today's Mount Kailash in Tibet's Ngari Prefecture.
+Notably, the epic's Kailasa is not a precise geographical description but a mythologized space. In early Vedic literature, "Kailasa" does not yet appear as a mountain name; in the epic tradition it is more a symbolic concept representing the sanctity of the Himalayan range rather than specifically referring to today's Mount Kailash in Tibet's Ngari Prefecture.
 
 This characteristic of "mythical geography" is key to understanding descriptions of Kailasa in ancient Indian religious literature.`,
     interpretation: `《罗摩衍那》作为印度两大史诗之一（另一部为《摩诃婆罗多》），其对凯拉萨的描述具有深远的宗教影响。
@@ -61,7 +61,7 @@ This transition from "mythical space" to "geographical sacred site" is a common 
     chapterEn: "Foreword & Chapter 1",
     sourceType: 'academic',
     verified: true,
-    fullQuote: `John Snelling（1943-1992）是伦敦佛教学会秘书长，他于1983年出版了《The Sacred Mountain: Travellers and Pilgrims at Mount Kailas in Western Tibet》一书。该书由藏传佛教领袖和Christmas Humphreys作序，是西方学术界关于冈仁波齐朝圣研究的重要著作。1990年的修订扩展版副标题增加了"The Complete Guide to Tibet's Mount Kailas"。
+    fullQuote: `John Snelling（1943-1992）是伦敦佛教学会秘书长，他于1983年出版了《The Sacred Mountain: Travellers and Pilgrims at Mount Kailas in Western Tibet》一书。该书由Christmas Humphreys作序，是西方学术界关于冈仁波齐朝圣研究的重要著作。1990年的修订扩展版增加了达赖喇嘛的序言，副标题改为"The Complete Guide to Tibet's Mount Kailas"。
 
 Snelling在书中写道：
 「冈仁波齐——世界上最神圣的山。这座偏远而卓越的山峰位于禁地西藏，其对称之完美，仿佛由超人之手建造。它从原始的景观中拔地而起：数千英尺高的水平分层基座，顶部冠以纯雪的完美锥体。」
@@ -69,7 +69,7 @@ Snelling在书中写道：
 
 关于四大宗教对冈仁波齐的崇敬，Snelling总结道：
 「对印度教徒而言，它是伟大湿婆神的宝座。佛教徒将其与强大的密宗本尊胜乐金刚联系在一起，也与圣人米拉日巴有关——他曾在古老的年代在此与一位苯教巫师进行法术对决。对苯教徒——西藏本土宗教的追随者——来说，它是他们创始人敦巴辛饶从天而降的巨大水晶。」`,
-    fullQuoteEn: `John Snelling (1943-1992) was General Secretary of the Buddhist Society, London. His 1983 book "The Sacred Mountain: Travellers and Pilgrims at Mount Kailas in Western Tibet" — with forewords by H.H. the 14th Dalai Lama and Christmas Humphreys — is a landmark Western academic study of Kailash pilgrimage. The 1990 revised edition added the subtitle "The Complete Guide to Tibet's Mount Kailas."
+    fullQuoteEn: `John Snelling (1943-1992) was General Secretary of the Buddhist Society, London. His 1983 book "The Sacred Mountain: Travellers and Pilgrims at Mount Kailas in Western Tibet" — with a foreword by Christmas Humphreys — is a landmark Western academic study of Kailash pilgrimage. The 1990 revised edition added a foreword by H.H. the 14th Dalai Lama and the subtitle "The Complete Guide to Tibet's Mount Kailas."
 
 Snelling wrote:
 "Mount Kailas — the most sacred mountain in the world. Uncannily symmetrical, this remote and remarkable peak located in the forbidden land of Tibet might have been built by superhuman hands. It stands out of a primordial landscape: a horizontally stratified plinth thousands of feet high, crowned with a perfect cone of pure snow."
@@ -130,7 +130,7 @@ Allen's unique contribution lies in combining Kailash's **religious significance
 
 3. **东西方视角的交汇**：书中记录了当西方探险家终于抵达冈仁波齐时，他们发现当地人已经在此朝圣了上千年。这种文化碰撞的叙事，比单纯的宗教介绍更加生动有力。
 
-本书由André Deutsch出版（ISBN 0708823513），是了解冈仁波齐的近现代探索史的最佳入门读物。`,
+本书由André Deutsch出版（ISBN 0233972811），是了解冈仁波齐的近现代探索史的最佳入门读物。`,
     interpretationEn: `Charles Allen's "A Mountain in Tibet" offers a unique lens for understanding Kailash — the **history of exploration**.
 
 1. **Dual narrative**: Allen masterfully weaves two threads: Kailash's sacred status in Eastern religions, and Westerners' quest to find this "mountain at the centre of the world." This dual narrative shows both the power of faith and the pursuit of science.
@@ -139,7 +139,7 @@ Allen's unique contribution lies in combining Kailash's **religious significance
 
 3. **East-West convergence**: The book records how, when Western explorers finally arrived at Kailash, they found locals had been making pilgrimage there for over a millennium. This narrative of cultural encounter is more vivid than purely religious exposition.
 
-Published by André Deutsch (ISBN 0708823513), this is the best introductory read for understanding the modern history of Kailash exploration.`
+Published by André Deutsch (ISBN 0233972811), this is the best introductory read for understanding the modern history of Kailash exploration.`
   },
   {
     book: "The Spiral Kora of Mount Kailash",
@@ -198,11 +198,11 @@ For pilgrims planning the kora, this paper is essential reference material. The 
     book: "《室犍陀往世书》",
     bookEn: "Skanda Purana",
     author: "传统归于毗耶娑（Vyasa），成书约公元7-14世纪",
-    chapter: "凯拉萨篇（Kailasa Khanda）",
-    chapterEn: "Kailasa Khanda",
+    chapter: "喜马拉雅篇（Himalaya Khanda）等篇章",
+    chapterEn: "Himalaya Khanda and related sections",
     sourceType: 'scripture',
     verified: true,
-    fullQuote: `《室犍陀往世书》（Skanda Purana）是印度教十八部大往世书（Mahapuranas）中篇幅最大的一部。需要说明的是，往世书中的"Kailasa Khanda"主要是指印度卡纳塔克邦（Karnataka）地区的朝圣指南，而非西藏的冈仁波齐。然而，往世书整体上确实将凯拉萨山尊为湿婆的居所和宇宙的中心。
+    fullQuote: `《室犍陀往世书》（Skanda Purana）是印度教十八部大往世书（Mahapuranas）中篇幅最大的一部。需要说明的是，学界一般并不认为《室犍陀往世书》中有一部独立的"凯拉萨篇"（Kailasa Khanda）；该往世书的不同篇章（如Himalaya Khanda等）提到凯拉萨山，整体上尊凯拉萨为湿婆的居所和宇宙的中心。
 
 往世书传统中关于凯拉萨的核心教义包括：
 
@@ -215,7 +215,7 @@ For pilgrims planning the kora, this paper is essential reference material. The 
 4. **Manasarovar湖**：与凯拉萨山紧密相连的玛旁雍错湖在往世书传统中被视为心灵净化之地。
 
 对于现代印度教徒而言，这些往世书传统为每年参加Kailash Mansarovar Yatra提供了经典依据。`,
-    fullQuoteEn: `The Skanda Purana is the largest of Hinduism's eighteen Mahapuranas. It should be noted that the Puranic "Kailasa Khanda" primarily refers to pilgrimage sites in Karnataka, India, rather than Mount Kailash in Tibet. However, the Purana tradition as a whole does venerate Mount Kailasa as Shiva's abode and the cosmic center.
+    fullQuoteEn: `The Skanda Purana is the largest of Hinduism's eighteen Mahapuranas. It should be noted that scholars generally do not recognize an independent "Kailasa Khanda" within the Skanda Purana; various sections (such as the Himalaya Khanda) mention Mount Kailasa, and the Purana tradition as a whole venerates Kailasa as Shiva's abode and the cosmic center.
 
 The core teachings about Kailasa in the Puranic tradition include:
 
@@ -230,16 +230,16 @@ The core teachings about Kailasa in the Puranic tradition include:
 For modern Hindus, these Puranic traditions provide scriptural basis for participating in the annual Kailash Mansarovar Yatra.`,
     interpretation: `《室犍陀往世书》是真实存在的印度教经典，但需要注意其内容的地理指向：
 
-1. **地理差异**：往世书的"Kailasa Khanda"主要描述的是印度南部的朝圣地，而非西藏的冈仁波齐。这是理解往世书文献时的一个关键点。
+1. **文献构成**：《室犍陀往世书》篇幅庞大、版本复杂，学界一般不认为其中有一部独立的"凯拉萨篇"。引用时应注明具体篇章，而非笼统称"凯拉萨篇"。
 
-2. **象征与实际的融合**：尽管往世书的具体篇章不直接指向西藏的冈仁波齐，但整个印度教往世书传统确实将"凯拉萨"尊为湿婆的神圣居所。这种从抽象概念到具体地理位置的认同，是一个逐步发展的历史过程。
+2. **象征与实际的融合**：往世书的具体篇章并不直接指向西藏的冈仁波齐，但整个印度教往世书传统确实将"凯拉萨"尊为湿婆的神圣居所。这种从抽象概念到具体地理位置的认同，是一个逐步发展的历史过程。
 
 3. **诚实呈现**：作为一个负责任的平台，我们有义务如实呈现文献的实际内容，而不是为了增强"权威感"而虚构细节。往世书对"凯拉萨"的尊崇是真实的，但这种尊崇的历史演变过程也是真实的。`,
     interpretationEn: `The Skanda Purana is a genuine Hindu scripture, but its geographical referent requires nuance:
 
-1. **Geographical distinction**: The Puranic "Kailasa Khanda" primarily describes pilgrimage sites in South India, not Mount Kailash in Tibet. This is a crucial point in understanding the Puranic literature.
+1. **Textual structure**: The Skanda Purana is vast and textually complex, and scholars generally do not recognize an independent "Kailasa Khanda" within it. Citations should name the specific section rather than a "Kailasa Khanda."
 
-2. **Symbolic-actual convergence**: Although specific Puranic chapters do not directly reference Mount Kailash in Tibet, the broader Hindu Puranic tradition does venerate "Kailasa" as Shiva's sacred abode. The identification of this abstract concept with a specific geographical location was a gradual historical process.
+2. **Symbolic-actual convergence**: Specific Puranic chapters do not directly reference Mount Kailash in Tibet, but the broader Hindu Puranic tradition does venerate "Kailasa" as Shiva's sacred abode. The identification of this abstract concept with a specific geographical location was a gradual historical process.
 
 3. **Honest presentation**: As a responsible platform, we have an obligation to present what the texts actually contain, rather than fabricating details to create a false sense of "authority." The Puranic reverence for "Kailasa" is real — and the historical evolution of this reverence is equally real.`
   },
@@ -296,9 +296,9 @@ Bernbaum currently teaches at UC Berkeley, continuing research on sacred mountai
     chapterEn: "The Deeds of Perfect Peace and Nirvana",
     sourceType: 'scripture',
     verified: true,
-    fullQuote: `《米拉日巴传》是藏传佛教噶举派最著名的圣徒传记，由15世纪宁玛派瑜伽士仓央赫鲁嘎（Tsangnyön Heruka，意为"疯僧"，1452-1507）根据口传传统编纂而成。全书共12章，分"轮回世间大行之部"（3章，记述米拉日巴早年复仇学咒的经历）和"寂静涅槃大行之部"（9章，记述其依止玛尔巴修行、苦行成就、救度众生的事迹）。
+    fullQuote: `《米拉日巴传》是藏传佛教噶举派最著名的圣徒传记，由15世纪噶举派（噶玛噶举）瑜伽士仓央赫鲁嘎（Tsangnyön Heruka，意为"疯僧"，1452-1507）根据口传传统编纂而成。全书共12章，分"轮回世间大行之部"（3章，记述米拉日巴早年复仇学咒的经历）和"寂静涅槃大行之部"（9章，记述其依止玛尔巴修行、苦行成就、救度众生的事迹）。
 
-米拉日巴（1040-1123）是藏传佛教噶举派祖师玛尔巴的弟子，被尊为西藏最伟大的瑜伽士和诗人。他在喜马拉雅山区苦行多年，仅着单薄棉衣却能在冰雪中生存，其道歌（mgur）至今传唱于整个藏文化区。
+米拉日巴（1052-1135）是藏传佛教噶举派祖师玛尔巴的弟子，被尊为西藏最伟大的瑜伽士和诗人。他在喜马拉雅山区苦行多年，仅着单薄棉衣却能在冰雪中生存，其道歌（mgur）至今传唱于整个藏文化区。
 
 中文译本有多种：
 - 张澄基译《密勒日巴尊者传》（1965年）以及《密勒日巴大师歌集》——台湾慧炬出版社，是最早且流传最广的中文译本
@@ -309,10 +309,10 @@ Bernbaum currently teaches at UC Berkeley, continuing research on sacred mountai
 - Andrew Quintman译 "The Life of Milarepa"（Penguin Classics, 2010）——目前学术引用最多的英译本
 - Garma C.C. Chang（张澄基）译 "The Hundred Thousand Songs of Milarepa"（1962, Shambhala Publications）
 
-⚠️ 需要诚实说明：广为人知的"米拉日巴与苯教徒那若本琼在冈仁波齐斗法争山"的故事，**并不见于仓央赫鲁嘎原著《米拉日巴传》的任何章节**。据学者李初初考证，这一故事是后期佛教徒根据民间传说进行的文学改编，目的是为藏传佛教对冈仁波齐的神圣性主张提供叙事依据。本教学者对此故事的真实性提出了合理质疑。然而，米拉日巴本人确实在冈仁波齐一带修行，《米拉日巴传》中记载了他在喜马拉雅山区的苦行和传法活动。`,
-    fullQuoteEn: `"The Life of Milarepa" is the most famous saint's biography in the Kagyu tradition of Tibetan Buddhism, compiled by the 15th-century Nyingma yogi Tsangnyön Heruka (the "Madman of Tsang," 1452-1507) from oral traditions. The book has 12 chapters divided into "The Deeds of Samsaric Wanderings" (3 chapters on his early life and revenge) and "The Deeds of Perfect Peace and Nirvana" (9 chapters on his practice under Marpa, ascetic accomplishments, and teaching).
+⚠️ 需要诚实说明：广为人知的"米拉日巴与苯教徒那若本琼在冈仁波齐斗法争山"的故事，见于仓央赫鲁嘎编纂的《米拉日巴传》第11章和《十万歌》第22章——成书于15世纪，距米拉日巴去世约400年，属于宗教文学叙事而非同时代史料。据学者李初初考证，这一故事是后期佛教徒根据民间传说进行的文学改编，目的是为藏传佛教对冈仁波齐的神圣性主张提供叙事依据。本教学者对此故事的真实性提出了合理质疑。然而，米拉日巴本人确实在冈仁波齐一带修行，《米拉日巴传》中记载了他在喜马拉雅山区的苦行和传法活动。`,
+    fullQuoteEn: `"The Life of Milarepa" is the most famous saint's biography in the Kagyu tradition of Tibetan Buddhism, compiled by the 15th-century Kagyu (Karma Kagyu) yogi Tsangnyön Heruka (the "Madman of Tsang," 1452-1507) from oral traditions. The book has 12 chapters divided into "The Deeds of Samsaric Wanderings" (3 chapters on his early life and revenge) and "The Deeds of Perfect Peace and Nirvana" (9 chapters on his practice under Marpa, ascetic accomplishments, and teaching).
 
-Milarepa (1040-1123) was a disciple of Marpa, the founder of the Kagyu lineage. He is revered as Tibet's greatest yogi and poet. He practiced asceticism in the Himalayan region for years, surviving in snow and ice wearing only a thin cotton cloth. His spiritual songs (mgur) are still sung throughout Tibetan cultural areas.
+Milarepa (1052-1135) was a disciple of Marpa, the founder of the Kagyu lineage. He is revered as Tibet's greatest yogi and poet. He practiced asceticism in the Himalayan region for years, surviving in snow and ice wearing only a thin cotton cloth. His spiritual songs (mgur) are still sung throughout Tibetan cultural areas.
 
 Chinese translations:
 - Zhang Chengji (Garma C.C. Chang): "Biography of Milarepa" (1965) and "The Hundred Thousand Songs of Milarepa" — Wisdom Torch Publishing, Taiwan; the earliest and most widely circulated Chinese translation
@@ -322,12 +322,12 @@ English translations:
 - Andrew Quintman: "The Life of Milarepa" (Penguin Classics, 2010) — the most academically cited English translation
 - Garma C.C. Chang: "The Hundred Thousand Songs of Milarepa" (1962, Shambhala Publications)
 
-⚠️ Honest scholarly note: The widely known story of "Milarepa's magical contest with the Bönpo Naro Bonchung at Mount Kailash" does NOT appear in any chapter of Tsangnyön Heruka's original "Life of Milarepa." According to scholar Li Chuchu's textual research, this story was a later literary adaptation by Buddhist authors based on folk legends, intended to provide narrative justification for Tibetan Buddhism's claim to Kailash's sacred authority. Bön scholars have raised reasonable doubts about the story's authenticity. However, Milarepa did practice in the Kailash region, and "The Life of Milarepa" documents his ascetic practices and teaching activities throughout the Himalayas.`,
+⚠️ Honest scholarly note: The widely known story of "Milarepa's magical contest with the Bönpo Naro Bonchung at Mount Kailash" is told in chapter 11 of Tsangnyön Heruka's "Life of Milarepa" and chapter 22 of "The Hundred Thousand Songs of Milarepa" — compiled in the 15th century, roughly 400 years after Milarepa's death. It is religious literature, not a contemporary historical record. According to scholar Li Chuchu's textual research, this story was a later literary adaptation by Buddhist authors based on folk legends, intended to provide narrative justification for Tibetan Buddhism's claim to Kailash's sacred authority. Bön scholars have raised reasonable doubts about the story's authenticity. However, Milarepa did practice in the Kailash region, and "The Life of Milarepa" documents his ascetic practices and teaching activities throughout the Himalayas.`,
     interpretation: `《米拉日巴传》是理解藏传佛教与冈仁波齐关系的重要文献。其特殊价值在于：
 
 1. **最接近冈仁波齐的一手资料**：在本书库所有文献中，《米拉日巴传》与冈仁波齐的地理关系最为直接。米拉日巴的修行区域涵盖了今天的阿里地区和喜马拉雅山南麓，他在冈仁波齐的瑜伽洞至今仍是朝圣者的重要参拜点。
 
-2. **区分文本与传说**：我们诚实地指出斗法故事不在原著中，但这并不削弱《米拉日巴传》的价值。恰恰相反：区分历史文本与民间传说，使我们能够更准确地理解佛苯关系的历史演变。斗法传说虽然晚出，但它反映了佛苯在冈仁波齐话语权上的历史竞争，本身就是一个有价值的文化现象。
+2. **区分文本与传说**：我们诚实地指出斗法故事出自15世纪的《米拉日巴传》与《十万歌》，而非同时代史料，但这并不削弱《米拉日巴传》的价值。恰恰相反：区分历史文本与民间传说，使我们能够更准确地理解佛苯关系的历史演变。斗法传说虽然晚出，但它反映了佛苯在冈仁波齐话语权上的历史竞争，本身就是一个有价值的文化现象。
 
 3. **噶举派的核心文本**：《米拉日巴传》是噶举派最重要的圣徒传记，而噶举派对冈仁波齐的神圣化贡献最大。通过米拉日巴→玛尔巴→那若巴→帝洛巴的传承谱系，噶举派将冈仁波齐纳入了印度密教的法脉传承。
 
@@ -336,7 +336,7 @@ English translations:
 
 1. **Closest primary source to Kailash**: Among all texts in our library, "The Life of Milarepa" has the most direct geographical connection to Kailash. Milarepa's practice territory covered today's Ngari Prefecture and the southern Himalayan foothills. His meditation cave at Kailash remains an important pilgrimage site.
 
-2. **Distinguishing text from legend**: We honestly note that the contest story is not in the original text, but this does not diminish the book's value. On the contrary: distinguishing historical texts from folk legends enables more accurate understanding of Buddhist-Bön historical relations. While the contest legend is of later origin, it reflects the historical competition for Kailash authority — itself a valuable cultural phenomenon.
+2. **Distinguishing text from legend**: We honestly note that the contest story comes from the 15th-century "Life of Milarepa" and "Hundred Thousand Songs," not from contemporary historical records, but this does not diminish the book's value. On the contrary: distinguishing historical texts from folk legends enables more accurate understanding of Buddhist-Bön historical relations. While the contest legend is of later origin, it reflects the historical competition for Kailash authority — itself a valuable cultural phenomenon.
 
 3. **Core Kagyu text**: "The Life of Milarepa" is the Kagyu tradition's most important saint's biography, and the Kagyu contributed most to Kailash's sacralization. Through the lineage Milarepa→Marpa→Naropa→Tilopa, the Kagyu integrated Kailash into the Indian tantric transmission.
 
@@ -400,12 +400,12 @@ The Chinese edition is published by China Tibetology Publishing House (ISBN 978-
     sourceType: 'academic',
     verified: true,
     sourceUrl: 'https://etd.library.emory.edu/concern/etds/6m311q73x',
-    fullQuote: `Shreyas Rajagopal于2024年在Emory大学完成的硕士论文《Journeys to the Transcendent: Finding Mount Kailāsa in Texts, Topography, and Temples》是近年来关于冈仁波齐最全面的学术研究之一。该论文从文本、地理和寺庙建筑三个维度考察了冈仁波齐在印度教、佛教和耆那教中的神圣地位。
+    fullQuote: `Shreyas Rajagopal于2024年在Emory大学完成的本科荣誉学士论文《Journeys to the Transcendent: Finding Mount Kailāsa in Texts, Topography, and Temples》是近年来关于冈仁波齐最全面的学术研究之一。该论文从文本、地理和寺庙建筑三个维度考察了冈仁波齐在印度教、佛教和耆那教中的神圣地位。
 
 Rajagopal在论文中论证了一个核心观点：冈仁波齐的"不可抵达性"（inaccessibility）恰恰是其神圣性的来源。因为绝大多数信徒无法亲身前往，冈仁波齐反而在宗教想象中获得了更大的神圣力量。这种"距离创造神圣"的机制，也解释了为什么印度各地建立了大量的"凯拉萨"象征性寺庙（如Ellora的Kailāśanātha石窟寺）。
 
 论文还分析了耆那教与冈仁波齐的关系。在耆那教传统中，冈仁波齐被称为"八足山"（Ashtapada），是第一位祖师勒舍波（Rishabhanatha, 亦称Adinatha）获得最终解脱（Moksha）的地点。耆那教经典《Adipurana》中记载了勒舍波在此修行的故事。`,
-    fullQuoteEn: `Shreyas Rajagopal's 2024 M.A. thesis at Emory University, "Journeys to the Transcendent: Finding Mount Kailāsa in Texts, Topography, and Temples," is one of the most comprehensive recent academic studies of Mount Kailash. The thesis examines Kailash's sacred status in Hinduism, Buddhism, and Jainism through three dimensions: texts, topography, and temple architecture.
+    fullQuoteEn: `Shreyas Rajagopal's 2024 B.A. honors thesis at Emory University, "Journeys to the Transcendent: Finding Mount Kailāsa in Texts, Topography, and Temples," is one of the most comprehensive recent academic studies of Mount Kailash. The thesis examines Kailash's sacred status in Hinduism, Buddhism, and Jainism through three dimensions: texts, topography, and temple architecture.
 
 Rajagopal argues a core thesis: Mount Kailash's very "inaccessibility" is the source of its sacredness. Because the vast majority of devotees cannot visit in person, Kailash gains even greater sacred power in religious imagination. This mechanism of "distance creating sanctity" also explains why numerous symbolic "Kailasa" temples were built throughout India (such as the Kailāśanātha cave temple at Ellora).
 

@@ -23,7 +23,7 @@ Here's everything you need to know to plan yours.
 |-------|:----------:|:----:|:------:|:-------:|
 | April | -5 ~ 10°C | Dry | Low | Snow on pass — for experienced trekkers only |
 | **May** | **-2 ~ 13°C** | **Dry** | **Moderate** | **Best overall window** |
-| June | 2 ~ 16°C | Occasional | High (Saga Dawa festival) | Good but crowded mid-month |
+| June | 2 ~ 16°C | Occasional | High (Saga Dawa festival) | Good (Saga Dawa was 31 May) |
 | July-Aug | 5 ~ 19°C | Rainy | Moderate | Afternoon thunderstorms, muddy trails |
 | **September** | **0 ~ 14°C** | **Dry** | **Moderate** | **Second best window** |
 | October | -4 ~ 10°C | Dry | Low | Cold; season closes late October |
@@ -33,7 +33,7 @@ Here's everything you need to know to plan yours.
 ### The Route: 3-Day Standard Itinerary
 
 **Day 1: Darchen → Drirapuk (22 km, 6-8 hours)**
-- Start at 4,600m, climb gently to 5,200m
+- Start at 4,600m, climb gently to 5,080m
 - Follow the Lhaqu Valley upstream
 - Sleep at Drirapuk Monastery, facing Kailash's north face
 - **Tip:** Don't rush. This is your acclimatization day.
@@ -45,7 +45,7 @@ Here's everything you need to know to plan yours.
 - After the pass: steep descent past Tsoji Lake
 - **Headlamp is mandatory. Poles will save your knees.**
 
-**Day 3: Zunzhepu → Darchen (14 km, 4-5 hours)**
+**Day 3: Zunzhepu → Darchen (12 km, 3-4 hours)**
 - Gentle descent through golden grasslands
 - Back to Darchen by early afternoon
 - You've done it.
@@ -74,7 +74,7 @@ International travelers need **three documents**:
 | Food & incidentals | $100-150 |
 | **Total estimate** | **$2,200-3,500** |
 
-The Indian government Yatra route (via Lipulekh Pass) costs significantly less (₹1.5-2.5 lakhs / ~$1,800-3,000) but has limited spots.
+The Indian government (MEA) Yatra offers two routes: Lipulekh (~₹2.09 lakh, ~$2,400) and Nathu La (~₹3.31 lakh, ~$3,800) in 2026, with a quota of 1,000 pilgrims.
 
 ### Altitude: The Real Challenge
 

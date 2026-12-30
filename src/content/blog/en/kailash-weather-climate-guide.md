@@ -63,7 +63,7 @@ May is the most popular month for the Kailash kora, and for good reason — it o
 
 **Rain/Snow**: Low probability. May is a dry month on the plateau. Occasional light snowfall at higher elevations is possible but rarely disruptive.
 
-**Saga Dawa festival**: In many years, the Saga Dawa festival (the holiest day in the Tibetan Buddhist calendar) falls in late May or early June. In 2026, Saga Dawa is expected around late May to early June. This period draws the largest crowds of the year. If you seek solitude, avoid this window. If you wish to experience Kailash at its most spiritually vibrant, this is the time.
+**Saga Dawa festival**: In many years, the Saga Dawa festival (the holiest day in the Tibetan Buddhist calendar) falls in late May or early June. In 2026, Saga Dawa is expected on 31 May 2026. This period draws the largest crowds of the year. If you seek solitude, avoid this window. If you wish to experience Kailash at its most spiritually vibrant, this is the time.
 
 **Verdict**: The best all-around month. Book early — especially for the Saga Dawa window — as permits, transport, and accommodation fill months in advance.
 

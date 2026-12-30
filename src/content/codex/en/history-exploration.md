@@ -32,7 +32,7 @@ The Swedish explorer **Sven Hedin** (1865-1952) conducted the most thorough earl
 - Photographs of pilgrims on the kora (including the famous 1907 image documenting the massive 1906 Fire Horse Year pilgrimage)
 - Attempts to measure Kailash's elevation (his figure of 6,714m was later revised)
 
-Hedin made three separate attempts to reach the summit of Kailash but was unable to proceed beyond the lower slopes. He wrote extensively about the mountain in *Trans-Himalaya* (1909) and *Southern Tibet* (1917-1922).
+He wrote extensively about the mountain in *Trans-Himalaya* (1909) and *Southern Tibet* (1917-1922).
 
 ⚠️ **Honest note:** Hedin was a product of colonial-era exploration. His writings contain cultural biases and geopolitical assumptions characteristic of his time. His scientific contributions stand independently of his political views.
 

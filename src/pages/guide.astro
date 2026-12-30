@@ -202,15 +202,15 @@ const transportRoutes = [
     distanceEn: "~1200km",
     options: [
       { mode: "长途大巴", modeEn: "Long-distance bus", time: "2-3天（含日喀则中转）", timeEn: "2-3 days (via Shigatse)", cost: "400-600元", costEn: "400-600 RMB", note: "最经济但耗时，每天仅1-2班", noteEn: "Most economical but slow; only 1-2 departures daily" },
-      { mode: "包车/自驾", modeEn: "Private car / self-drive", time: "4-5天（经停珠峰）", timeEn: "4-5 days (via Everest)", cost: "3000-5000元/天", costEn: "3000-5000 RMB/day", note: "灵活自由，可沿途游览", noteEn: "Flexible; scenic stops along the way" },
+      { mode: "包车/自驾", modeEn: "Private car / self-drive", time: "4-5天（经停珠峰）", timeEn: "4-5 days (via Everest)", cost: "约8000-12000元/车（4天）", costEn: "~8000-12000 RMB/car (4 days)", note: "越野车含司机，不含食宿；按天约1600-3000元/天", noteEn: "4WD with driver, meals/lodging extra; ~1600-3000 RMB/day" },
       { mode: "飞机+包车", modeEn: "Fly + private car", time: "1天飞抵阿里+半天车程", timeEn: "1-day flight + half-day drive", cost: "机票约2500元+包车500元", costEn: "~2500 RMB flight + 500 RMB car", note: "最快但高海拔直飞风险大", noteEn: "Fastest, but flying directly to high altitude risky" }
     ]
   },
   {
     from: "日喀则",
     fromEn: "Shigatse",
-    distance: "约800公里",
-    distanceEn: "~800km",
+    distance: "约940公里",
+    distanceEn: "~940km",
     options: [
       { mode: "长途大巴", modeEn: "Long-distance bus", time: "1-2天", timeEn: "1-2 days", cost: "300-500元", costEn: "300-500 RMB", note: "班次较少，提前购票", noteEn: "Limited departures; book early" },
       { mode: "包车/拼车", modeEn: "Private/shared car", time: "2天（经停萨嘎）", timeEn: "2 days (via Saga)", cost: "2000-3000元", costEn: "2000-3000 RMB", note: "推荐方式，舒适安全", noteEn: "Recommended; comfortable and safe" }
@@ -222,7 +222,7 @@ const transportRoutes = [
     distance: "约1000公里（含入境）",
     distanceEn: "~1000km (including border crossing)",
     options: [
-      { mode: "陆路+包车", modeEn: "Overland + private car", time: "7-10天", timeEn: "7-10 days", cost: "5000-8000元", costEn: "5000-8000 RMB", note: "经吉隆口岸入境，风景绝美但艰苦", noteEn: "Via Gyirong Port; spectacular but arduous" },
+      { mode: "陆路+包车", modeEn: "Overland + private car", time: "7-10天", timeEn: "7-10 days", cost: "5000-8000元", costEn: "5000-8000 RMB", note: "经吉隆口岸入境，风景绝美但艰苦（⚠️ 2026年8月26日起吉隆口岸因尼泊尔洪水关闭，截至2026年底未恢复，请改从拉萨进出）", noteEn: "Via Gyirong Port; spectacular but arduous (⚠️ Gyirong land border closed since 26 Aug 2026 after Nepal floods; not reopened as of end-2026 — enter via Lhasa instead)" },
       { mode: "飞机+包车", modeEn: "Fly + drive", time: "尼泊尔飞拉萨+拉萨出发", timeEn: "Fly KTM→Lhasa then drive", cost: "约4000元", costEn: "~4000 RMB", note: "需提前办妥中国签证和入藏函", noteEn: "Need China visa + Tibet permit in advance" }
     ]
   }
@@ -239,7 +239,7 @@ const accommodationPlaces = [
   {
     place: "塔尔钦",
     placeEn: "Darchen (base town)",
-    altitude: "4560m",
+    altitude: "4600m",
     options: [
       { type: "宾馆/酒店", typeEn: "Hotels", price: "200-800元/晚", priceEn: "200-800 RMB/night", detail: "有标间、热水、WiFi，旺季需提前一个月预订", detailEn: "Standard rooms with hot water and WiFi; book one month ahead in peak season" },
       { type: "客栈/青旅", typeEn: "Guesthouses / hostels", price: "80-200元/晚", priceEn: "80-200 RMB/night", detail: "多人间，公共卫浴，背包客首选", detailEn: "Dorm beds with shared bathroom; favored by backpackers" }
@@ -254,7 +254,7 @@ const accommodationPlaces = [
     ]
   },
   {
-    place: "尊最普寺",
+    place: "仲哲普寺（祖楚寺）",
     placeEn: "Zutulpuk Monastery",
     altitude: "4820m",
     options: [
@@ -275,23 +275,23 @@ const costReference = {
     { item: "国内飞拉萨机票（往返）", itemEn: "Domestic flights to Lhasa (round-trip)", range: "2000-5000元", rangeEn: "2000-5000 RMB", note: "出发城市差异大", noteEn: "Varies greatly by departure city" },
     { item: "拉萨至日喀则大巴", itemEn: "Lhasa to Shigatse bus", range: "100-150元", rangeEn: "100-150 RMB", note: "约5小时", noteEn: "~5 hours" },
     { item: "日喀则至塔尔钦大巴", itemEn: "Shigatse to Darchen bus", range: "300-500元", rangeEn: "300-500 RMB", note: "约2天", noteEn: "~2 days" },
-    { item: "拉萨至塔尔钦包车（单程）", itemEn: "Lhasa to Darchen private car (one-way)", range: "3000-5000元", rangeEn: "3000-5000 RMB", note: "4天行程，可多人分摊", noteEn: "4-day journey; split among passengers" },
-    { item: "阿里昆莎机场至塔尔钦", itemEn: "Ali Kunsha Airport to Darchen", range: "400-600元", rangeEn: "400-600 RMB", note: "约3小时车程", noteEn: "~3-hour drive" }
+    { item: "拉萨至塔尔钦包车（单程）", itemEn: "Lhasa to Darchen private car (one-way)", range: "约8000-12000元/车（4天）", rangeEn: "~8000-12000 RMB/car (4 days)", note: "越野车含司机，不含食宿，可多人分摊", noteEn: "4WD with driver, meals/lodging extra; split among passengers" },
+    { item: "阿里昆莎机场至塔尔钦", itemEn: "Ali Kunsha Airport to Darchen", range: "400-600元", rangeEn: "400-600 RMB", note: "约250公里，4-5小时车程", noteEn: "~250 km, 4-5 hours" }
   ],
   accommodation: [
     { item: "拉萨住宿（三星级）", itemEn: "Lhasa lodging (3-star)", range: "200-400元/晚", rangeEn: "200-400 RMB/night" },
     { item: "日喀则住宿（经济型）", itemEn: "Shigatse lodging (budget)", range: "150-300元/晚", rangeEn: "150-300 RMB/night" },
     { item: "塔尔钦住宿", itemEn: "Darchen lodging", range: "80-800元/晚", rangeEn: "80-800 RMB/night" },
     { item: "止热寺住宿", itemEn: "Drirapuk lodging", range: "80-150元/晚", rangeEn: "80-150 RMB/night" },
-    { item: "尊最普寺住宿", itemEn: "Zutulpuk lodging", range: "60-120元/晚", rangeEn: "60-120 RMB/night" }
+    { item: "仲哲普寺住宿", itemEn: "Zutulpuk lodging", range: "60-120元/晚", rangeEn: "60-120 RMB/night" }
   ],
   services: [
-    { item: "背夫（全程3天）", itemEn: "Porter (3-day kora)", range: "1500-2500元", rangeEn: "1500-2500 RMB", note: "负重15-20kg", noteEn: "Carries 15-20kg" },
-    { item: "骑马转山（全程）", itemEn: "Horse kora (full circuit)", range: "3000-5000元", rangeEn: "3000-5000 RMB", note: "含马夫，不含卓玛拉垭口段", noteEn: "Includes handler; excludes Drolma La pass section" },
+    { item: "背夫（全程3天）", itemEn: "Porter (3-day kora)", range: "800-1500元", rangeEn: "800-1500 RMB", note: "负重15-20kg", noteEn: "Carries 15-20kg" },
+    { item: "骑马转山（全程）", itemEn: "Horse kora (full circuit)", range: "2400-5000元", rangeEn: "2400-5000 RMB", note: "含马夫，不含卓玛拉垭口段", noteEn: "Includes handler; excludes Drolma La pass section" },
     { item: "向导费（3天）", itemEn: "Guide fee (3 days)", range: "800-1500元", rangeEn: "800-1500 RMB", note: "当地藏族向导，经验丰富", noteEn: "Local Tibetan guide, experienced" },
     { item: "边防证代办费（拉萨）", itemEn: "Border permit agency fee (Lhasa)", range: "100-200元", rangeEn: "100-200 RMB", note: "户籍地办理仅10-20元", noteEn: "Only 10-20 RMB at home city" },
     { item: "进藏函（外籍）", itemEn: "Tibet Travel Permit (foreigners)", range: "200-500元", rangeEn: "200-500 RMB", note: "通过旅行社办理", noteEn: "Via travel agency" },
-    { item: "景区门票", itemEn: "Scenic area entry fee", range: "150-200元", rangeEn: "150-200 RMB", note: "冈仁波齐+玛旁雍错联票", noteEn: "Combined Kailash + Manasarovar ticket" }
+    { item: "景区门票", itemEn: "Scenic area entry fee", range: "300元（各150元）", rangeEn: "300 RMB (150 each)", note: "冈仁波齐150元、玛旁雍错150元分开销售；转山观光车往返约110元", noteEn: "Kailash 150 RMB + Manasarovar 150 RMB sold separately; kora shuttle bus ~110 RMB round trip" }
   ],
   daily: [
     { item: "沿途餐饮（每日）", itemEn: "Meals on route (daily)", range: "50-100元", rangeEn: "50-100 RMB", note: "住宿点有简餐供应", noteEn: "Simple meals available at guesthouses" },
@@ -393,20 +393,20 @@ const horseYearInfo = {
     en: "Tibetan Buddhist tradition holds that Shakyamuni Buddha was born in the Year of the Horse. Mount Kailash is considered the mandala of Chakrasamvara. One kora during Horse Year is believed to equal 13 koras in any other year. Every Horse Year (once every 12 years), pilgrims from around the world converge at the foot of Kailash for the most important pilgrimage of their lives. 2026 is the Fire Horse Year in the Tibetan calendar. The next opportunity is 2038."
   },
   crowd: {
-    zh: "预计2026年转山人数将达到正常年份的3-5倍。塔尔钦的住宿容量约2000人，但高峰期可能涌入5000-8000人。寺院住宿点（止热寺、尊最普寺）床位极为紧张，绝大多数朝圣者需要露营。建议避开萨嘎达瓦节（藏历四月十五，约公历6月）高峰日，当日人流量可达平时的10倍。",
-    en: "Pilgrim numbers in 2026 are expected to be 3-5x a normal year. Darchen's lodging capacity is about 2,000 people, but peak periods may see 5,000-8,000. Monastery guesthouses (Drirapuk, Zutulpuk) will be extremely tight; most pilgrims will need to camp. Avoid the Saga Dawa festival peak day (15th day of the 4th Tibetan month, ~June) when crowds can be 10x normal."
+    zh: "预计2026年转山人数将达到正常年份的3-5倍。塔尔钦的住宿容量约2000人，但高峰期可能涌入5000-8000人。寺院住宿点（止热寺、尊最普寺）床位极为紧张，绝大多数朝圣者需要露营。建议避开萨嘎达瓦节（藏历四月十五，2026年为5月31日）高峰日，当日人流量可达平时的10倍。",
+    en: "Pilgrim numbers in 2026 are expected to be 3-5x a normal year. Darchen's lodging capacity is about 2,000 people, but peak periods may see 5,000-8,000. Monastery guesthouses (Drirapuk, Zutulpuk) will be extremely tight; most pilgrims will need to camp. Avoid the Saga Dawa festival peak day (15th day of the 4th Tibetan month; 31 May in 2026) when crowds can be 10x normal."
   },
   prep: {
     zh: "马年朝圣需要更充分的准备。住宿方面，必须自备帐篷和睡袋，不可依赖寺院床位。交通方面，建议提前3个月预订拉萨至塔尔钦的车辆，临时找车几乎不可能。证件方面，边防证办理人数激增，建议提前1个月在户籍地办理完毕。食物方面，沿途补给点可能被抢购一空，自备2-3天的口粮是明智之举。",
     en: "Horse Year pilgrimage demands extra preparation. Lodging: bring your own tent and sleeping bag — don't rely on monastery beds. Transport: book Lhasa-to-Darchen vehicles 3 months ahead; last-minute cars will be nearly impossible to find. Permits: application volumes surge — complete your border permit at your home city one month before departure. Food: trail supply points may sell out — carry 2-3 days of your own provisions."
   },
   keyDates: [
-    { date: "2026年4月中旬", dateEn: "Mid-April 2026", event: "转山道正式开放", eventEn: "Kora trail officially opens", note: "早期积雪可能未完全融化", noteEn: "Snow may not have fully melted" },
-    { date: "2026年5月下旬", dateEn: "Late May 2026", event: "第一批朝圣高峰", eventEn: "First pilgrimage peak", note: "印度朝圣团集中抵达", noteEn: "Indian pilgrimage groups arrive en masse" },
-    { date: "2026年6月中旬", dateEn: "Mid-June 2026", event: "萨嘎达瓦节", eventEn: "Saga Dawa Festival", note: "全年人流最密集的一天", noteEn: "Single busiest day of the entire year" },
+    { date: "2026年4月25日（暂定）", dateEn: "25 April 2026 (tentative)", event: "转山道正式开放", eventEn: "Kora trail officially opens", note: "以普兰县公告为准", noteEn: "Subject to official notice from Burang County" },
+    { date: "2026年6月中下旬", dateEn: "Mid-to-late June 2026", event: "第一批朝圣高峰", eventEn: "First pilgrimage peak", note: "首批印度官方朝圣团6月15日从德里出发、6月20日经乃堆拉入藏", noteEn: "First official Indian yatra batch departs Delhi 15 June and enters Tibet via Nathu La on 20 June" },
+    { date: "2026年5月31日", dateEn: "31 May 2026", event: "萨嘎达瓦节", eventEn: "Saga Dawa Festival", note: "全年人流最密集的一天", noteEn: "Single busiest day of the entire year" },
     { date: "2026年7月-8月", dateEn: "Jul-Aug 2026", event: "暑期国内朝圣高峰", eventEn: "Domestic summer pilgrimage peak", note: "雨季，但国内游客最多", noteEn: "Rainy season but most domestic visitors" },
     { date: "2026年9月-10月中旬", dateEn: "Sep to mid-Oct 2026", event: "秋季最佳朝圣窗口", eventEn: "Best autumn pilgrimage window", note: "天气最佳，强烈推荐", noteEn: "Best weather, strongly recommended" },
-    { date: "2026年10月下旬", dateEn: "Late Oct 2026", event: "转山道关闭", eventEn: "Kora trail closes", note: "视天气情况可能提前或延后", noteEn: "May close earlier or later depending on weather" }
+    { date: "2026年10月20日", dateEn: "20 October 2026", event: "转山道关闭", eventEn: "Kora trail closes", note: "2026年因暴雪提前闭园；常年一般11月1日起封闭", noteEn: "Closed early in 2026 due to heavy snow; in a normal year it closes around 1 November" }
   ]
 };
 
@@ -422,10 +422,10 @@ const suggestedItineraries = [
       { day: 3, title: "拉萨→日喀则（3850m）", titleEn: "Lhasa→Shigatse (3850m)", desc: "沿雅鲁藏布江前行，途经羊卓雍措（三大圣湖之一），翻越岗巴拉山（5030m）。车程约6小时，沿途风景壮丽。", descEn: "Follow the Brahmaputra River, pass Yamdrok Lake (one of three sacred lakes), cross Gambala Pass (5030m). ~6 hours driving with spectacular scenery." },
       { day: 4, title: "日喀则→珠峰大本营（5200m）", titleEn: "Shigatse→Everest Base Camp (5200m)", desc: "参观扎什伦布寺后出发，翻越嘉措拉山（5248m），傍晚抵达珠峰大本营，观日落金山。这是适应超高海拔的关键一天。", descEn: "Visit Tashilhunpo Monastery, depart, cross Gyatso La (5248m), arrive at EBC by evening for the golden sunset on Everest. A key day for ultra-high-altitude adaptation." },
       { day: 5, title: "珠峰→萨嘎（4500m）", titleEn: "Everest→Saga (4500m)", desc: "清晨观珠峰日出后出发，经老定日、佩枯错、希夏邦马峰，抵达萨嘎县城。车程约8小时，是旅途中最漫长的一天。", descEn: "Watch Everest sunrise, depart via Old Tingri, Pekutso Lake, Shishapangma Peak, arrive Saga. ~8 hours driving — the longest driving day." },
-      { day: 6, title: "萨嘎→塔尔钦（4560m）", titleEn: "Saga→Darchen (4560m)", desc: "最后一程！途经帕羊草原、玛旁雍错（圣湖），远眺纳木那尼峰，下午抵达冈仁波齐脚下的塔尔钦小镇。", descEn: "The final leg! Cross Paryang grasslands, pass Lake Manasarovar (the sacred lake), glimpse Naimona'nyi Peak, arrive at Darchen beneath Kailash by afternoon." },
+      { day: 6, title: "萨嘎→塔尔钦（4600m）", titleEn: "Saga→Darchen (4600m)", desc: "最后一程！途经帕羊草原、玛旁雍错（圣湖），远眺纳木那尼峰，下午抵达冈仁波齐脚下的塔尔钦小镇。", descEn: "The final leg! Cross Paryang grasslands, pass Lake Manasarovar (the sacred lake), glimpse Naimona'nyi Peak, arrive at Darchen beneath Kailash by afternoon." },
       { day: 7, title: "转山第1天：塔尔钦→止热寺（5080m）", titleEn: "Kora Day 1: Darchen→Drirapuk (5080m)", desc: "步行22公里，约7-9小时。沿拉曲河谷上行，经经幡广场和双腿佛塔，在止热寺仰望冈仁波齐壮丽的北壁。夜间气温可能降至-10°C。", descEn: "22km trek, ~7-9 hours. Ascend the Lha-chu Valley, pass the prayer-flag square and Chorten Kangnyi, gaze at Kailash's magnificent north face from Drirapuk. Night temps may drop to -10°C." },
-      { day: 8, title: "转山第2天：止热寺→尊最普寺（4820m）", titleEn: "Kora Day 2: Drirapuk→Zutulpuk (4820m)", desc: "最艰难的一天！翻越卓玛拉垭口（5630m），全程22公里，约10-12小时。垭口段的经幡海洋、慈悲湖和天舞台石刻是最难忘的体验。务必在日出前出发。", descEn: "The hardest day! Cross Drolma La Pass (5630m), 22km total, ~10-12 hours. The ocean of prayer flags, Lake of Compassion, and rock carvings at the pass are unforgettable. Must depart before sunrise." },
-      { day: 9, title: "转山第3天：尊最普寺→塔尔钦（4560m）", titleEn: "Kora Day 3: Zutulpuk→Darchen (4560m)", desc: "最后8公里，约3-4小时。沿河谷下行，地势平缓，是相对轻松的一段。抵达塔尔钦后举行小型庆祝仪式，完成朝圣。", descEn: "Final 8km, ~3-4 hours. Gentle descent along the valley — the easiest section. Arrive at Darchen, hold a small celebration ceremony. Pilgrimage complete." },
+      { day: 8, title: "转山第2天：止热寺→仲哲普寺（4820m）", titleEn: "Kora Day 2: Drirapuk→Zutulpuk (4820m)", desc: "最艰难的一天！翻越卓玛拉垭口（5630m），全程约18-22公里，约10-12小时。垭口段的经幡海洋、慈悲湖和天舞台石刻是最难忘的体验。务必在日出前出发。", descEn: "The hardest day! Cross Drolma La Pass (5630m), 22km total, ~10-12 hours. The ocean of prayer flags, Lake of Compassion, and rock carvings at the pass are unforgettable. Must depart before sunrise." },
+      { day: 9, title: "转山第3天：仲哲普寺→塔尔钦（4600m）", titleEn: "Kora Day 3: Zutulpuk→Darchen (4600m)", desc: "最后约12公里，约3-4小时。沿河谷下行，地势平缓，是相对轻松的一段。抵达塔尔钦后举行小型庆祝仪式，完成朝圣。", descEn: "Final 8km, ~3-4 hours. Gentle descent along the valley — the easiest section. Arrive at Darchen, hold a small celebration ceremony. Pilgrimage complete." },
       { day: 10, title: "塔尔钦→拉萨（返程）", titleEn: "Darchen→Lhasa (return)", desc: "可乘飞机从阿里昆莎机场返回拉萨（约1.5小时），或原路包车返回。建议飞机返程以节省时间和体力。", descEn: "Fly back to Lhasa from Ali Kunsha Airport (~1.5 hours) or drive back the original route. Flying back is recommended to save time and energy." }
     ]
   },
@@ -436,10 +436,10 @@ const suggestedItineraries = [
     summaryEn: "For time-limited pilgrims with strong fitness. Fly directly to Ali and begin the kora immediately, skipping the long overland journey. Risk: minimal altitude acclimatization significantly increases AMS risk.",
     days: [
       { day: 1, title: "飞抵拉萨（3650m）", titleEn: "Fly to Lhasa (3650m)", desc: "当天抵达拉萨，立即休息，开始服用红景天和高原安。多喝水，不要洗澡。", descEn: "Arrive Lhasa, rest immediately, begin Rhodiola and Gaoyuan'an. Hydrate well, no shower." },
-      { day: 2, title: "拉萨→阿里昆莎机场→塔尔钦", titleEn: "Lhasa→Ali Kunsha Airport→Darchen", desc: "早班机飞往阿里（约1.5小时），乘车前往塔尔钦（约3小时）。全天休息，适应4560米海拔。这是决定能否成功转山的关键期。", descEn: "Morning flight to Ali (~1.5h), drive to Darchen (~3h). Rest all day, adapt to 4560m. This is the critical period that determines kora success." },
+      { day: 2, title: "拉萨→阿里昆莎机场→塔尔钦", titleEn: "Lhasa→Ali Kunsha Airport→Darchen", desc: "早班机飞往阿里（约1.5小时），乘车前往塔尔钦（约3小时）。全天休息，适应4600米海拔。这是决定能否成功转山的关键期。", descEn: "Morning flight to Ali (~1.5h), drive to Darchen (~3h). Rest all day, adapt to 4600m. This is the critical period that determines kora success." },
       { day: 3, title: "转山第1天：塔尔钦→止热寺", titleEn: "Kora Day 1: Darchen→Drirapuk", desc: "如身体无严重高反，开始转山。22公里，7-9小时。如感不适，在塔尔钦再休息一天。", descEn: "If no severe AMS symptoms, begin kora. 22km, 7-9 hours. If uncomfortable, rest one more day in Darchen." },
-      { day: 4, title: "转山第2天：止热寺→尊最普寺", titleEn: "Kora Day 2: Drirapuk→Zutulpuk", desc: "翻越卓玛拉垭口，最艰苦的一天。务必在日出前出发，带足氧气和水。", descEn: "Cross Drolma La — the toughest day. Must depart before sunrise. Carry ample oxygen and water." },
-      { day: 5, title: "转山第3天：尊最普寺→塔尔钦", titleEn: "Kora Day 3: Zutulpuk→Darchen", desc: "最后8公里轻松步行，完成转山。下午休整，可去玛旁雍错湖边静坐。", descEn: "Easy final 8km walk. Kora complete! Rest in the afternoon; optionally sit by Lake Manasarovar." },
+      { day: 4, title: "转山第2天：止热寺→仲哲普寺", titleEn: "Kora Day 2: Drirapuk→Zutulpuk", desc: "翻越卓玛拉垭口，最艰苦的一天。务必在日出前出发，带足氧气和水。", descEn: "Cross Drolma La — the toughest day. Must depart before sunrise. Carry ample oxygen and water." },
+      { day: 5, title: "转山第3天：仲哲普寺→塔尔钦", titleEn: "Kora Day 3: Zutulpuk→Darchen", desc: "最后约12公里轻松步行，完成转山。下午休整，可去玛旁雍错湖边静坐。", descEn: "Easy final 12km walk. Kora complete! Rest in the afternoon; optionally sit by Lake Manasarovar." },
       { day: 6, title: "朝圣湖玛旁雍错", titleEn: "Manasarovar pilgrimage", desc: "乘车前往玛旁雍错（三大圣湖之一），绕湖部分路段。下午参观即乌寺，感受圣湖的宁静与神圣。", descEn: "Drive to Lake Manasarovar (one of three sacred lakes), walk a portion of the lake circuit. Visit Chiu Monastery in the afternoon." },
       { day: 7, title: "返回拉萨", titleEn: "Return to Lhasa", desc: "从阿里昆莎机场飞回拉萨，行程结束。建议在拉萨再多住1天休息恢复。", descEn: "Fly back to Lhasa from Ali Kunsha Airport. Trip complete. Recommend one extra rest day in Lhasa." }
     ]
@@ -447,8 +447,8 @@ const suggestedItineraries = [
   {
     name: "尼泊尔入境朝圣线",
     nameEn: "Nepal Entry Pilgrimage Route",
-    summary: "从加德满都经吉隆口岸入藏，是一条风景壮美但条件艰苦的路线。适合有高原经验、时间充裕的朝圣者。全程约14-16天。",
-    summaryEn: "Enter Tibet from Kathmandu via Gyirong Port. A spectacular but demanding route. Suitable for altitude-experienced pilgrims with ample time. ~14-16 days total.",
+    summary: "⚠️ 2026年8月26日起吉隆口岸陆路因尼泊尔洪水关闭，截至2026年底未恢复，本路线暂不可行，请改从拉萨进出。以下为原路线供参考：从加德满都经吉隆口岸入藏，是一条风景壮美但条件艰苦的路线。适合有高原经验、时间充裕的朝圣者。全程约14-16天。",
+    summaryEn: "⚠️ The Gyirong/Kerung land border has been closed since 26 Aug 2026 after floods in Nepal and had not reopened as of end-2026 — this route is currently unavailable; enter via Lhasa instead. Original route for reference: enter Tibet from Kathmandu via Gyirong Port. A spectacular but demanding route. Suitable for altitude-experienced pilgrims with ample time. ~14-16 days total.",
     days: [
       { day: 1, title: "加德满都休整（1400m）", titleEn: "Kathmandu rest (1400m)", desc: "在加德满都办理中国签证（如需），联系旅行社办理进藏函。参观博达哈大佛塔和斯瓦扬布纳寺（猴庙），为朝圣之旅祈福。", descEn: "Process China visa in Kathmandu if needed; arrange Tibet Travel Permit through an agency. Visit Boudhanath Stupa and Swayambhunath (Monkey Temple) for pilgrimage blessings." },
       { day: 2, title: "加德满都→吉隆镇（2700m）", titleEn: "Kathmandu→Gyirong Town (2700m)", desc: "乘车前往中尼边境吉隆口岸（约6-8小时），入境中国后乘车至吉隆镇。海拔从1400m升至2700m，第一级适应。", descEn: "Drive to Gyirong border port (6-8 hours). Cross into China, drive to Gyirong Town. Altitude rises from 1400m to 2700m — first stage of adaptation." },
@@ -514,10 +514,10 @@ const suggestedItineraries = [
           <h3 class="font-display text-2xl font-bold" data-lang-content="en" style="display: none;">Physical Pilgrimage</h3>
         </div>
         <p class="text-gray-300 leading-relaxed" data-lang-content="zh">
-          52公里的山路，是对身体的极限挑战。从海拔4560米的塔尔钦出发，翻越5630米的卓玛拉垭口，每一步都在与高反、寒冷、疲惫对抗。这不是简单的徒步，而是用身体丈量信仰的距离。当双腿酸痛、呼吸急促时，你才真切感受到：原来信仰需要如此真实的付出。
+          52公里的山路，是对身体的极限挑战。从海拔4600米的塔尔钦出发，翻越5630米的卓玛拉垭口，每一步都在与高反、寒冷、疲惫对抗。这不是简单的徒步，而是用身体丈量信仰的距离。当双腿酸痛、呼吸急促时，你才真切感受到：原来信仰需要如此真实的付出。
         </p>
         <p class="text-gray-300 leading-relaxed" data-lang-content="en" style="display: none;">
-          52 kilometers of mountain trails—a physical challenge. Starting from Darchen at 4,560m, crossing Drolma La at 5,630m. Every step battles altitude sickness, cold, and exhaustion. This is not mere trekking; it is measuring faith with your body.
+          52 kilometers of mountain trails—a physical challenge. Starting from Darchen at 4,600m, crossing Drolma La at 5,630m. Every step battles altitude sickness, cold, and exhaustion. This is not mere trekking; it is measuring faith with your body.
         </p>
       </div>
 
@@ -585,8 +585,8 @@ const suggestedItineraries = [
               </div>
               <p class="text-kailash-gold font-bold text-xl" data-lang-content="zh">{bestTime.season}</p>
               <p class="text-kailash-gold font-bold text-xl" data-lang-content="en" style="display: none;">{bestTime.seasonEn}</p>
-              <p class="text-gray-600 mt-2" data-lang-content="zh">每年冬季（11月-次年3月）大雪封山，转山道关闭。2026年为马年，如天气条件允许可能提前至3月下旬开放，但4月中旬更为稳妥。</p>
-              <p class="text-gray-600 mt-2" data-lang-content="en" style="display: none;">Winter closure Nov–Mar due to heavy snow. For the 2026 Horse Year, the trail may open as early as late March if weather permits, but mid-April is more reliable.</p>
+              <p class="text-gray-600 mt-2" data-lang-content="zh">2026年转山道暂定4月25日开放，因暴雪于10月20日提前闭园；2027年开放时间另行通知。常年一般11月1日至次年4月下旬封闭，具体以普兰县公告为准。</p>
+              <p class="text-gray-600 mt-2" data-lang-content="en" style="display: none;">In 2026 the kora opened on 25 April (tentative) and closed early on 20 October due to heavy snow; the 2027 opening date will be announced separately. In a normal year the trail is closed from about 1 November to late April. Always check official notice from Burang County.</p>
             </div>
             <div class="bg-white rounded-xl p-6 shadow-md">
               <div class="flex items-center gap-3 mb-2">
@@ -806,8 +806,8 @@ const suggestedItineraries = [
       <div class="text-center mb-16">
         <h2 class="font-display text-4xl font-bold mb-4" data-lang-content="zh">高原反应预防</h2>
         <h2 class="font-display text-4xl font-bold mb-4" data-lang-content="en" style="display: none;">Altitude Sickness Prevention</h2>
-        <p class="text-gray-400" data-lang-content="zh">海拔4560米起步，最高5630米，高反是最大挑战</p>
-        <p class="text-gray-400" data-lang-content="en" style="display: none;">Starting at 4,560m, peaking at 5,630m—altitude sickness is the biggest challenge</p>
+        <p class="text-gray-400" data-lang-content="zh">海拔4600米起步，最高5630米，高反是最大挑战</p>
+        <p class="text-gray-400" data-lang-content="en" style="display: none;">Starting at 4,600m, peaking at 5,630m—altitude sickness is the biggest challenge</p>
       </div>
 
       <div class="grid md:grid-cols-2 gap-6">

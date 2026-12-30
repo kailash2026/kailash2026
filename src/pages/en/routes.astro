@@ -19,7 +19,7 @@ const routePlans = {
         day: "Day 1",
         title: "Darchen → Drirapuk",
         distance: "22 km",
-        altitude: "4600m → 5200m",
+        altitude: "4600m → 5080m",
         duration: "6-8 hours",
         description: "Depart from Darchen, pass Choku Gompa, follow Lhaqu Valley upstream to Drirapuk. Relatively gentle terrain for altitude adaptation. Arrive before 3 PM to rest early for Day 2.",
         highlights: ["Choku Gompa", "Mani Stone Piles", "Drirapuk (only lodging)"],
@@ -29,7 +29,7 @@ const routePlans = {
         day: "Day 2",
         title: "Drirapuk → Drolma La → Darchen",
         distance: "30 km",
-        altitude: "5200m → 5630m → 4600m",
+        altitude: "5080m → 5630m → 4600m",
         duration: "10-14 hours",
         description: "Depart at 3-4 AM in darkness with headlamps. Cross 5630m Drolma La. Descend past Tsoji Lake and Zhongzhepu Temple without stopping, continue directly to Darchen. Ultimate test of body and will.",
         highlights: ["Drolma La (5630m, highest point)", "Tsoji Lake", "Zhongzhepu Temple", "Darchen (finish)"],
@@ -44,14 +44,14 @@ const routePlans = {
     totalDuration: "3 Days 2 Nights",
     difficulty: "Moderate",
     difficultyColor: "blue",
-    description: "The classic Kora itinerary. Day 1 for altitude adaptation, Day 2 for pass crossing, Day 3 easy return. Two nights at Drirapuk and Zunzhepu. Reasonable pace for most pilgrims.",
+    description: "The classic Kora itinerary. Day 1 for altitude adaptation, Day 2 for pass crossing, Day 3 easy return. Two nights at Drirapuk and Zhongzhepu. Reasonable pace for most pilgrims. (Summing the station distances gives about 49 km; the traditional figure and most sources cite 52 km, and segment distances vary by source.)",
     warning: "",
     days: [
       {
         day: "Day 1",
         title: "Darchen → Drirapuk",
         distance: "22 km",
-        altitude: "4600m → 5200m",
+        altitude: "4600m → 5080m",
         duration: "6-8 hours",
         description: "Depart from Darchen, pass Choku Gompa, follow Lhaqu Valley upstream to Drirapuk. Gentle terrain for altitude adaptation. Drirapuk faces Kailash's north face—perfect for photos.",
         highlights: ["Choku Gompa", "Mani Stone Piles", "Drirapuk (D1 camp, north face view)"],
@@ -61,7 +61,7 @@ const routePlans = {
         day: "Day 2",
         title: "Drirapuk → Zunzhepu",
         distance: "18 km",
-        altitude: "5200m → 5630m → 4800m",
+        altitude: "5080m → 5630m → 4800m",
         duration: "8-10 hours",
         description: "The hardest day. Depart early to cross 5630m Drolma La, the highest point. Descend past Tsoji Lake (Mercy Lake) to Zunzhepu Temple. Multiple teahouses along the way for rest and resupply.",
         highlights: ["Drolma La (5630m, highest point)", "Tsoji Lake", "Zunzhepu Temple (D2 camp)"],
@@ -86,14 +86,14 @@ const routePlans = {
     totalDuration: "1 Day (12-22 hours)",
     difficulty: "Extreme",
     difficultyColor: "purple",
-    description: "Completing the 52-56 km outer Kora in one day is the most challenging form of pilgrimage. Elevation 4560m→5630m→4560m. Ultimate test of fitness, altitude adaptation, and willpower. Every year there are rescue cases due to altitude sickness, hypothermia, and getting lost.",
+    description: "Completing the 52-56 km outer Kora in one day is the most challenging form of pilgrimage. Elevation 4600m→5630m→4600m. Ultimate test of fitness, altitude adaptation, and willpower. Every year there are rescue cases due to altitude sickness, hypothermia, and getting lost.",
     warning: "⚠️ Extremely high risk! Rescue cases occur every year. Only for three groups: experienced Tibetan pilgrims, professional endurance athletes/trail runners, and rare hardcore trekkers with exceptional fitness. Ordinary tourists must NOT attempt!",
     days: [
       {
         day: "Day 1",
         title: "Darchen → Drolma La → Darchen",
         distance: "52-56 km",
-        altitude: "4560m → 5630m → 4560m",
+        altitude: "4600m → 5630m → 4600m",
         duration: "12-22 hours",
         description: "Start before midnight (23:00-24:00), reach Drolma La at dawn, descend and return to Darchen by evening. No lodging, minimal rest. Requires exceptional fitness and altitude adaptation.",
         highlights: ["Drolma La (5630m, highest point)", "Tsoji Lake", "Zhongzhepu Temple", "Darchen (finish)"],
@@ -104,19 +104,19 @@ const routePlans = {
 };
 
 const supplyStations = [
-  { id: 1, name: "Darchen (Start)", altitude: 4560, distance: "0km", type: "camp", supplies: ["Full supplies", "Hotels", "Restaurants", "Shops", "Medical clinic"], services: "Major town: lodging, dining, shopping, medical services" },
-  { id: 2, name: "Choku Gompa", altitude: 4750, distance: "+3.8km", type: "teahouse", supplies: ["Butter Tea", "Hot Water", "Instant Noodles", "Snacks"], services: "Small teahouse, recommended stop 10–20 min" },
+  { id: 1, name: "Darchen (Start)", altitude: 4600, distance: "0km", type: "camp", supplies: ["Full supplies", "Hotels", "Restaurants", "Shops", "Medical clinic"], services: "Major town: lodging, dining, shopping, medical services" },
+  { id: 2, name: "Sexung Prayer Flags", altitude: 4700, distance: "7km", type: "teahouse", supplies: ["Butter Tea", "Milk Tea", "Hot Water", "Instant Noodles", "Biscuits"], services: "Small teahouse, recommended stop 10–20 min" },
   { id: 3, name: "Choku Bridge", altitude: 4800, distance: "+2.6km", type: "teahouse", supplies: ["Hot Water", "Drinks", "Snacks"], services: "Roadside stall" },
   { id: 4, name: "Jomu Waterfall", altitude: 4900, distance: "+4.5km", type: "teahouse", supplies: ["Butter Tea", "Hot Water", "Instant Noodles"], services: "Temporary shelter" },
   { id: 5, name: "Hayagriva Rock Teahouse", altitude: 5000, distance: "+2.3km", type: "teahouse", supplies: ["Butter Tea", "Milk Tea", "Hot Water", "Instant Noodles", "Biscuits", "Energy Bars"], services: "Medium teahouse" },
-  { id: 6, name: "Drirapuk Gompa", altitude: 5200, distance: "+4.2km (D1 Camp)", type: "camp", supplies: ["Full meals", "Snacks", "Basic Medicine", "Oxygen"], services: "Major supply station: restaurant + lodging + shop" },
+  { id: 6, name: "Drirapuk Gompa", altitude: 5080, distance: "+4.2km (D1 Camp)", type: "camp", supplies: ["Butter Tea", "Milk Tea", "Tibetan Noodles", "Egg Fried Rice", "Instant Noodles", "Biscuits", "Chocolate", "Beef Jerky", "Water", "Drinks", "Snacks", "Basic Medicine", "Oxygen"], services: "Major supply station: restaurant + lodging + shop" },
   { id: 7, name: "Drolma La Pass", altitude: 5630, distance: "+5.8km (Highest Point)", type: "peak", supplies: [], services: "Prayer flags & mani stones only. Stop 5–10 min, pass quickly. Stay warm & windproof" },
   { id: 8, name: "Tsoji Lake", altitude: 5400, distance: "+2.6km", type: "teahouse", supplies: ["Butter Tea", "Hot Water", "Instant Noodles"], services: "Small teahouse" },
-  { id: 9, name: "3rd Immovable Peg Teahouse", altitude: 5100, distance: "+2.4km", type: "teahouse", supplies: ["Butter Tea", "Hot Water", "Instant Noodles", "Snacks"], services: "Small teahouse" },
-  { id: 10, name: "Zunzhepu Temple", altitude: 4800, distance: "+3.2km (D2 Camp)", type: "camp", supplies: ["Basic meals", "Hot Water", "Instant Noodles", "Snacks"], services: "Medium supply station: restaurant + lodging" },
-  { id: 11, name: "Zongdui Teahouse", altitude: 4700, distance: "+4.5km", type: "teahouse", supplies: ["Butter Tea", "Hot Water", "Instant Noodles", "Snacks"], services: "Small teahouse" },
-  { id: 12, name: "4th Immovable Peg", altitude: 4650, distance: "+3.8km", type: "teahouse", supplies: ["Hot Water", "Drinks", "Snacks"], services: "Roadside stall" },
-  { id: 13, name: "Darchen (Finish)", altitude: 4560, distance: "+2.5km", type: "camp", supplies: ["Full supplies", "Hotels", "Restaurants", "Shops", "Medical clinic"], services: "Major town: celebrate your completion!" }
+  { id: 9, name: "3rd Immovable Peg Teahouse", altitude: 5100, distance: "+2.4km", type: "teahouse", supplies: ["Butter Tea", "Milk Tea", "Hot Water", "Instant Noodles", "Biscuits"], services: "Medium teahouse" },
+  { id: 10, name: "Sky Dancer Exit", altitude: 4900, distance: "+3km", type: "teahouse", supplies: ["Hot Water", "Drinks", "Snacks"], services: "Temporary shelter" },
+  { id: 11, name: "Zhongzhepu Temple (Zutulpuk)", altitude: 4800, distance: "+4.5km (D2 Camp)", type: "camp", supplies: ["Butter Tea", "Tibetan Noodles", "Instant Noodles", "Snacks"], services: "Medium supply station: restaurant + basic lodging" },
+  { id: 12, name: "Zongdui Teahouse", altitude: 4700, distance: "+6.2km", type: "teahouse", supplies: ["Hot Water", "Drinks", "Snacks"], services: "Roadside stall" },
+  { id: 13, name: "Darchen (Finish)", altitude: 4600, distance: "+4km (Finish)", type: "camp", supplies: ["Full supplies", "Hotels", "Restaurants", "Shops", "Medical clinic"], services: "Major town: celebrate your completion!" }
 ];
 ---
 
